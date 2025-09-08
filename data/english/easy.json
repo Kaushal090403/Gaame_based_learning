@@ -1,0 +1,222 @@
+[
+    {
+        "question": "What is the noun in the sentence: 'The apple fell from the tree.'?",
+        "options": [
+            "apple",
+            "fell",
+            "from",
+            "the"
+        ],
+        "answer": "apple",
+        "explanation": "The correct answer is 'apple' because it best fits the question."
+    },
+    {
+        "question": "Which word is a verb: 'The dog barked loudly.'?",
+        "options": [
+            "dog",
+            "barked",
+            "loudly",
+            "The"
+        ],
+        "answer": "barked",
+        "explanation": "The correct answer is 'barked' because it best fits the question."
+    },
+    {
+        "question": "Choose the noun: 'She read a book.'",
+        "options": [
+            "She",
+            "read",
+            "book",
+            "a"
+        ],
+        "answer": "book",
+        "explanation": "The correct answer is 'book' because it best fits the question."
+    },
+    {
+        "question": "Choose the adjective: 'It was a bright day.'",
+        "options": [
+            "bright",
+            "was",
+            "day",
+            "It"
+        ],
+        "answer": "bright",
+        "explanation": "The correct answer is 'bright' because it best fits the question."
+    },
+    {
+        "question": "Which word is an adverb: 'He runs quickly.'",
+        "options": [
+            "He",
+            "runs",
+            "quickly",
+            "None"
+        ],
+        "answer": "quickly",
+        "explanation": "The correct answer is 'quickly' because it best fits the question."
+    },
+    {
+        "question": "Identify the noun: 'Birds fly in the sky.'",
+        "options": [
+            "Birds",
+            "fly",
+            "in",
+            "the"
+        ],
+        "answer": "Birds",
+        "explanation": "The correct answer is 'Birds' because it best fits the question."
+    },
+    {
+        "question": "Choose the correct article: '__ orange is juicy.'",
+        "options": [
+            "A",
+            "An",
+            "The",
+            "None"
+        ],
+        "answer": "An",
+        "explanation": "The correct answer is 'An' because it best fits the question."
+    },
+    {
+        "question": "Pick the verb: 'Rita sings well.'",
+        "options": [
+            "Rita",
+            "sings",
+            "well",
+            "None"
+        ],
+        "answer": "sings",
+        "explanation": "The correct answer is 'sings' because it best fits the question."
+    },
+    {
+        "question": "Which is a preposition: 'The cat is under the table.'",
+        "options": [
+            "cat",
+            "under",
+            "is",
+            "table"
+        ],
+        "answer": "under",
+        "explanation": "The correct answer is 'under' because it best fits the question."
+    },
+    {
+        "question": "Identify the pronoun: 'He is my brother.'",
+        "options": [
+            "He",
+            "my",
+            "brother",
+            "is"
+        ],
+        "answer": "He",
+        "explanation": "The correct answer is 'He' because it best fits the question."
+    },
+    {
+        "question": "Which word is a verb: 'Birds fly high'?",
+        "options": [
+            "Birds",
+            "fly",
+            "high",
+            "word"
+        ],
+        "answer": "fly",
+        "explanation": "The correct answer is 'fly' because it best fits the question."
+    },
+    {
+        "question": "What is the plural of 'book'?",
+        "options": [
+            "bookes",
+            "book",
+            "books",
+            "bookies"
+        ],
+        "answer": "books",
+        "explanation": "The correct answer is 'books' because it best fits the question."
+    },
+    {
+        "question": "Which is a question word?",
+        "options": [
+            "why",
+            "the",
+            "is",
+            "and"
+        ],
+        "answer": "why",
+        "explanation": "The correct answer is 'why' because it best fits the question."
+    },
+    {
+        "question": "What is the opposite of 'cold'?",
+        "options": [
+            "hot",
+            "ice",
+            "snow",
+            "cool"
+        ],
+        "answer": "hot",
+        "explanation": "The correct answer is 'hot' because it best fits the question."
+    },
+    {
+        "question": "Choose the correct spelling:",
+        "options": [
+            "becaus",
+            "becos",
+            "because",
+            "becuse"
+        ],
+        "answer": "because",
+        "explanation": "The correct answer is 'because' because it best fits the question."
+    },
+    {
+        "question": "Which word is a noun?",
+        "options": [
+            "apple",
+            "run",
+            "go",
+            "quickly"
+        ],
+        "answer": "apple",
+        "explanation": "The correct answer is 'apple' because it best fits the question."
+    },
+    {
+        "question": "What do we call the words 'is', 'am', 'are'?",
+        "options": [
+            "verbs",
+            "nouns",
+            "articles",
+            "pronouns"
+        ],
+        "answer": "verbs",
+        "explanation": "The correct answer is 'verbs' because it best fits the question."
+    },
+    {
+        "question": "Fill in the blank: She ___ a good singer.",
+        "options": [
+            "is",
+            "are",
+            "were",
+            "be"
+        ],
+        "answer": "is",
+        "explanation": "The correct answer is 'is' because it best fits the question."
+    },
+    {
+        "question": "Choose the correct sentence:",
+        "options": [
+            "He playing football.",
+            "He play football.",
+            "He is playing football.",
+            "He playing is football."
+        ],
+        "answer": "He is playing football.",
+        "explanation": "The correct answer is 'He is playing football.' because it best fits the question."
+    },
+    {
+        "question": "What is the opposite of 'short'?",
+        "options": [
+            "tiny",
+            "tall",
+            "long",
+            "big"
+        ],
+        "answer": "tall",
+        "explanation": "The correct answer is 'tall' because it best fits the question."
+    }
+]

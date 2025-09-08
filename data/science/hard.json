@@ -1,0 +1,222 @@
+[
+    {
+        "question": "What is the process by which green plants make their food?",
+        "options": [
+            "Respiration",
+            "Transpiration",
+            "Photosynthesis",
+            "Evaporation"
+        ],
+        "answer": "Photosynthesis",
+        "explanation": "The correct answer is 'Photosynthesis' because it best fits the question."
+    },
+    {
+        "question": "Which part of the cell contains genetic material?",
+        "options": [
+            "Cytoplasm",
+            "Nucleus",
+            "Cell wall",
+            "Membrane"
+        ],
+        "answer": "Nucleus",
+        "explanation": "The correct answer is 'Nucleus' because it best fits the question."
+    },
+    {
+        "question": "What is the unit of electrical resistance?",
+        "options": [
+            "Volt",
+            "Watt",
+            "Ohm",
+            "Ampere"
+        ],
+        "answer": "Ohm",
+        "explanation": "The correct answer is 'Ohm' because it best fits the question."
+    },
+    {
+        "question": "Which organ is responsible for filtering blood in the human body?",
+        "options": [
+            "Heart",
+            "Lungs",
+            "Kidney",
+            "Liver"
+        ],
+        "answer": "Kidney",
+        "explanation": "The correct answer is 'Kidney' because it best fits the question."
+    },
+    {
+        "question": "Which law explains the relationship between force, mass, and acceleration?",
+        "options": [
+            "Newton's First Law",
+            "Newton's Second Law",
+            "Law of Conservation",
+            "Ohm's Law"
+        ],
+        "answer": "Newton's Second Law",
+        "explanation": "The correct answer is 'Newton's Second Law' because it best fits the question."
+    },
+    {
+        "question": "What is the chemical formula of common salt?",
+        "options": [
+            "H2O",
+            "NaCl",
+            "CO2",
+            "O2"
+        ],
+        "answer": "NaCl",
+        "explanation": "The correct answer is 'NaCl' because it best fits the question."
+    },
+    {
+        "question": "Which part of the brain controls balance and coordination?",
+        "options": [
+            "Cerebrum",
+            "Cerebellum",
+            "Medulla",
+            "Spinal Cord"
+        ],
+        "answer": "Cerebellum",
+        "explanation": "The correct answer is 'Cerebellum' because it best fits the question."
+    },
+    {
+        "question": "What is the speed of light in vacuum (approx)?",
+        "options": [
+            "300,000 km/s",
+            "150,000 km/s",
+            "30,000 km/s",
+            "3,000 km/s"
+        ],
+        "answer": "300,000 km/s",
+        "explanation": "The correct answer is '300,000 km/s' because it best fits the question."
+    },
+    {
+        "question": "Which element is most abundant in the Earth's crust?",
+        "options": [
+            "Iron",
+            "Silicon",
+            "Oxygen",
+            "Calcium"
+        ],
+        "answer": "Oxygen",
+        "explanation": "The correct answer is 'Oxygen' because it best fits the question."
+    },
+    {
+        "question": "Which gas is responsible for the greenhouse effect?",
+        "options": [
+            "Oxygen",
+            "Nitrogen",
+            "Carbon Dioxide",
+            "Helium"
+        ],
+        "answer": "Carbon Dioxide",
+        "explanation": "The correct answer is 'Carbon Dioxide' because it best fits the question."
+    },
+    {
+        "question": "What part of the plant is responsible for reproduction?",
+        "options": [
+            "Leaf",
+            "Stem",
+            "Flower",
+            "Root"
+        ],
+        "answer": "Flower",
+        "explanation": "The correct answer is 'Flower' because it best fits the question."
+    },
+    {
+        "question": "Which blood cells help fight infections?",
+        "options": [
+            "Red blood cells",
+            "Platelets",
+            "White blood cells",
+            "Plasma"
+        ],
+        "answer": "White blood cells",
+        "explanation": "The correct answer is 'White blood cells' because it best fits the question."
+    },
+    {
+        "question": "What type of energy is stored in food?",
+        "options": [
+            "Mechanical",
+            "Electrical",
+            "Chemical",
+            "Thermal"
+        ],
+        "answer": "Chemical",
+        "explanation": "The correct answer is 'Chemical' because it best fits the question."
+    },
+    {
+        "question": "What is the name of the process where liquid changes to gas at any temperature?",
+        "options": [
+            "Evaporation",
+            "Condensation",
+            "Boiling",
+            "Freezing"
+        ],
+        "answer": "Evaporation",
+        "explanation": "The correct answer is 'Evaporation' because it best fits the question."
+    },
+    {
+        "question": "What is the SI unit of force?",
+        "options": [
+            "Watt",
+            "Joule",
+            "Newton",
+            "Pascal"
+        ],
+        "answer": "Newton",
+        "explanation": "The correct answer is 'Newton' because it best fits the question."
+    },
+    {
+        "question": "Which disease is caused by a virus?",
+        "options": [
+            "Malaria",
+            "Typhoid",
+            "Influenza",
+            "Scurvy"
+        ],
+        "answer": "Influenza",
+        "explanation": "The correct answer is 'Influenza' because it best fits the question."
+    },
+    {
+        "question": "How many bones are there in the adult human body?",
+        "options": [
+            "206",
+            "210",
+            "220",
+            "208"
+        ],
+        "answer": "206",
+        "explanation": "The correct answer is '206' because it best fits the question."
+    },
+    {
+        "question": "Which part of the atom has a negative charge?",
+        "options": [
+            "Proton",
+            "Neutron",
+            "Electron",
+            "Nucleus"
+        ],
+        "answer": "Electron",
+        "explanation": "The correct answer is 'Electron' because it best fits the question."
+    },
+    {
+        "question": "What is the powerhouse of the cell?",
+        "options": [
+            "Nucleus",
+            "Mitochondria",
+            "Cytoplasm",
+            "Ribosome"
+        ],
+        "answer": "Mitochondria",
+        "explanation": "The correct answer is 'Mitochondria' because it best fits the question."
+    },
+    {
+        "question": "Which of the following is a renewable source of energy?",
+        "options": [
+            "Coal",
+            "Natural Gas",
+            "Petroleum",
+            "Solar Energy"
+        ],
+        "answer": "Solar Energy",
+        "explanation": "The correct answer is 'Solar Energy' because it best fits the question."
+    }
+]

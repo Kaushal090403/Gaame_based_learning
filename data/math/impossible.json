@@ -1,0 +1,121 @@
+[{
+        "question": "What is the volume of a rectangular prism with a length of 10 cm, a width of 5 cm, and a height of 2 cm?",
+        "options": ["17 cm³", "34 cm³", "50 cm³", "100 cm³"],
+        "answer": "100 cm³",
+        "hint": "Volume is calculated by multiplying length, width, and height."
+    },
+    {
+        "question": "If a car travels 150 miles in 2.5 hours, what is its average speed in miles per hour?",
+        "options": ["50 mph", "60 mph", "75 mph", "375 mph"],
+        "answer": "60 mph",
+        "hint": "Speed = distance / time."
+    },
+    {
+        "question": "What is the difference between a rational and an irrational number?",
+        "options": ["A rational number can be written as a fraction, an irrational number cannot.", "A rational number is a whole number, an irrational number is a decimal.", "A rational number is positive, an irrational number is negative.", "There is no difference."],
+        "answer": "A rational number can be written as a fraction, an irrational number cannot.",
+        "hint": "Pi (π) is a famous example of an irrational number."
+    },
+    {
+        "question": "A right triangle has a hypotenuse of 13 and one side of 5. What is the length of the other side?",
+        "options": ["8", "12", "14", "15"],
+        "answer": "12",
+        "hint": "Use the Pythagorean theorem: $a^2 + b^2 = c^2$."
+    },
+    {
+        "question": "What is the solution to the inequality $2x - 3 > 9$?",
+        "options": ["$x > 6$", "$x < 6$", "$x > 3$", "$x < 3$"],
+        "answer": "$x > 6$",
+        "hint": "Solve it just like a regular equation, but remember to keep the inequality sign."
+    },
+    {
+        "question": "What is the value of $x$ in the equation $3(x-2) = 15$?",
+        "options": ["5", "7", "17", "9"],
+        "answer": "7",
+        "hint": "First, distribute the 3, then solve for x."
+    },
+    {
+        "question": "A cylindrical can has a radius of 4 cm and a height of 10 cm. What is its volume?",
+        "options": ["$40\\pi$ cm³", "$80\\pi$ cm³", "$160\\pi$ cm³", "$160$ cm³"],
+        "answer": "$160\\pi$ cm³",
+        "hint": "The formula for the volume of a cylinder is $V = \\pi r^2h$."
+    },
+    {
+        "question": "What is the median of the following set of numbers: {4, 7, 1, 9, 2, 8, 5}?",
+        "options": ["5", "4", "7", "8"],
+        "answer": "5",
+        "hint": "Order the numbers from least to greatest and find the middle value."
+    },
+    {
+        "question": "What is the greatest common factor (GCF) of 36 and 48?",
+        "options": ["6", "12", "18", "4"],
+        "answer": "12",
+        "hint": "Find the largest number that divides both 36 and 48."
+    },
+    {
+        "question": "What is the formula for the area of a trapezoid?",
+        "options": ["$A = lw$", "$A = \\frac{1}{2}bh$", "$A = \\frac{1}{2}h(b_1 + b_2)$", "$A = s^2$"],
+        "answer": "$A = \\frac{1}{2}h(b_1 + b_2)$",
+        "hint": "It involves the height and the two parallel bases."
+    },
+    {
+        "question": "Solve the system of equations: $y = x + 3$ and $y = 2x - 1$",
+        "options": ["(4, 7)", "(2, 5)", "(1, 4)", "(3, 6)"],
+        "answer": "(4, 7)",
+        "hint": "Set the two equations equal to each other and solve for $x$, then find $y$."
+    },
+    {
+        "question": "What is the probability of rolling a number greater than 4 on a standard six-sided die?",
+        "options": ["1/6", "1/3", "1/2", "2/3"],
+        "answer": "1/3",
+        "hint": "The numbers greater than 4 are 5 and 6."
+    },
+    {
+        "question": "What is the reciprocal of $2/3$?",
+        "options": ["$-2/3$", "$3/2$", "2/3", "-3/2"],
+        "answer": "$3/2$",
+        "hint": "To find the reciprocal, flip the numerator and the denominator."
+    },
+    {
+        "question": "What is the sum of the interior angles of a pentagon?",
+        "options": ["360°", "540°", "720°", "180°"],
+        "answer": "540°",
+        "hint": "Use the formula $(n - 2) \\times 180°$, where $n$ is the number of sides."
+    },
+    {
+        "question": "A store is having a sale. A sweater that originally cost $60 is now on sale for $45. What is the percentage discount?",
+        "options": ["15%", "25%", "30%", "40%"],
+        "answer": "25%",
+        "hint": "Find the discount amount, then divide it by the original price and multiply by 100."
+    },
+    {
+        "question": "What is the slope of a line that passes through the points (2, 3) and (4, 7)?",
+        "options": ["1", "2", "3", "4"],
+        "answer": "2",
+        "hint": "The slope formula is $m = \\frac{y_2 - y_1}{x_2 - x_1}$."
+    },
+    {
+        "question": "If you borrow $1000 at a simple interest rate of 5% per year, how much interest will you owe after 2 years?",
+        "options": ["$50", "$100", "$1000", "$1100"],
+        "answer": "$100",
+        "hint": "Interest = principal × rate × time."
+    },
+    {
+        "question": "What is the absolute value of $-8$?",
+        "options": ["8", "-8", "0", "16"],
+        "answer": "8",
+        "hint": "The absolute value of a number is its distance from zero on the number line."
+    },
+    {
+        "question": "Simplify the expression: $(x^2)^3$",
+        "options": ["$x^5$", "$x^6$", "$3x^2$", "$x^{23}$"],
+        "answer": "$x^6$",
+        "hint": "When raising a power to another power, you multiply the exponents."
+    },
+    {
+        "question": "What is the result of adding the fractions $1/3$ and $1/4$?",
+        "options": ["$2/7$", "$1/12$", "$7/12$", "$1/3$"],
+        "answer": "$7/12$",
+        "hint": "Find a common denominator before adding."
+    }
+]

@@ -1,0 +1,222 @@
+[
+    {
+        "question": "What is 12 \u00c3\u2014 3?",
+        "options": [
+            "36",
+            "34",
+            "33",
+            "30"
+        ],
+        "answer": "36",
+        "explanation": "The correct answer is '36' because it best fits the question."
+    },
+    {
+        "question": "What is 144 \u00c3\u00b7 12?",
+        "options": [
+            "11",
+            "12",
+            "13",
+            "10"
+        ],
+        "answer": "12",
+        "explanation": "The correct answer is '12' because it best fits the question."
+    },
+    {
+        "question": "What is the square of 9?",
+        "options": [
+            "81",
+            "72",
+            "90",
+            "99"
+        ],
+        "answer": "81",
+        "explanation": "The correct answer is '81' because it best fits the question."
+    },
+    {
+        "question": "What is 5\u00c2\u00b2?",
+        "options": [
+            "25",
+            "10",
+            "15",
+            "20"
+        ],
+        "answer": "25",
+        "explanation": "The correct answer is '25' because it best fits the question."
+    },
+    {
+        "question": "What is the value of 3\u00c2\u00b3?",
+        "options": [
+            "9",
+            "27",
+            "12",
+            "30"
+        ],
+        "answer": "27",
+        "explanation": "The correct answer is '27' because it best fits the question."
+    },
+    {
+        "question": "What is the LCM of 4 and 5?",
+        "options": [
+            "10",
+            "20",
+            "25",
+            "15"
+        ],
+        "answer": "20",
+        "explanation": "The correct answer is '20' because it best fits the question."
+    },
+    {
+        "question": "What is the HCF of 8 and 12?",
+        "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+        ],
+        "answer": "4",
+        "explanation": "The correct answer is '4' because it best fits the question."
+    },
+    {
+        "question": "What is 15% of 200?",
+        "options": [
+            "30",
+            "20",
+            "25",
+            "35"
+        ],
+        "answer": "30",
+        "explanation": "The correct answer is '30' because it best fits the question."
+    },
+    {
+        "question": "Solve: 5x = 25. What is x?",
+        "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+        ],
+        "answer": "5",
+        "explanation": "The correct answer is '5' because it best fits the question."
+    },
+    {
+        "question": "What is 2.5 + 3.7?",
+        "options": [
+            "6.2",
+            "6.1",
+            "7.2",
+            "5.9"
+        ],
+        "answer": "6.2",
+        "explanation": "The correct answer is '6.2' because it best fits the question."
+    },
+    {
+        "question": "What is the value of 6\u00c2\u00b2?",
+        "options": [
+            "36",
+            "30",
+            "32",
+            "40"
+        ],
+        "answer": "36",
+        "explanation": "The correct answer is '36' because it best fits the question."
+    },
+    {
+        "question": "What is the HCF of 18 and 24?",
+        "options": [
+            "6",
+            "12",
+            "3",
+            "9"
+        ],
+        "answer": "6",
+        "explanation": "The correct answer is '6' because it best fits the question."
+    },
+    {
+        "question": "Simplify: 4(2 + 3)",
+        "options": [
+            "20",
+            "10",
+            "18",
+            "15"
+        ],
+        "answer": "20",
+        "explanation": "The correct answer is '20' because it best fits the question."
+    },
+    {
+        "question": "What is 10% of 500?",
+        "options": [
+            "50",
+            "10",
+            "100",
+            "60"
+        ],
+        "answer": "50",
+        "explanation": "The correct answer is '50' because it best fits the question."
+    },
+    {
+        "question": "Which number is a multiple of both 3 and 4?",
+        "options": [
+            "12",
+            "9",
+            "8",
+            "7"
+        ],
+        "answer": "12",
+        "explanation": "The correct answer is '12' because it best fits the question."
+    },
+    {
+        "question": "What is 3.5 + 4.5?",
+        "options": [
+            "8.0",
+            "9.0",
+            "7.5",
+            "7.0"
+        ],
+        "answer": "8.0",
+        "explanation": "The correct answer is '8.0' because it best fits the question."
+    },
+    {
+        "question": "Solve: 2x + 6 = 14",
+        "options": [
+            "4",
+            "5",
+            "6",
+            "8"
+        ],
+        "answer": "4",
+        "explanation": "The correct answer is '4' because it best fits the question."
+    },
+    {
+        "question": "What is the mean of 2, 4, 6, 8?",
+        "options": [
+            "5",
+            "6",
+            "4",
+            "7"
+        ],
+        "answer": "5",
+        "explanation": "The correct answer is '5' because it best fits the question."
+    },
+    {
+        "question": "What is 20% of 80?",
+        "options": [
+            "16",
+            "14",
+            "18",
+            "20"
+        ],
+        "answer": "16",
+        "explanation": "The correct answer is '16' because it best fits the question."
+    },
+    {
+        "question": "What is 6 \u00c3\u2014 7?",
+        "options": [
+            "42",
+            "36",
+            "48",
+            "40"
+        ],
+        "answer": "42",
+        "explanation": "The correct answer is '42' because it best fits the question."
+    }
+]

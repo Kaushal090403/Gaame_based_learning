@@ -1,0 +1,121 @@
+[{
+        "question": "What is the difference between a 'lie' and an 'exaggeration'?",
+        "options": ["There is no difference.", "A lie is an outright falsehood, while an exaggeration is stretching the truth.", "A lie is always intentional, while an exaggeration is not.", "An exaggeration is more serious than a lie."],
+        "answer": "A lie is an outright falsehood, while an exaggeration is stretching the truth.",
+        "hint": "An exaggeration still has a kernel of truth in it."
+    },
+    {
+        "question": "Which of these is the correct use of a semicolon?",
+        "options": ["She likes to run; he likes to read.", "She likes to run, he likes to read.", "She likes to run; and he likes to read.", "She likes to run he likes to read."],
+        "answer": "She likes to run; he likes to read.",
+        "hint": "Semicolons connect two closely related independent clauses."
+    },
+    {
+        "question": "What is the term for a short, amusing story about a real person or event, often used to illustrate a point?",
+        "options": ["Fable", "Parable", "Anecdote", "Allegory"],
+        "answer": "Anecdote",
+        "hint": "This is a story used in a conversation or speech."
+    },
+    {
+        "question": "Which of the following correctly uses the subjunctive mood?",
+        "options": ["If I were a millionaire, I would travel the world.", "If I was a millionaire, I would travel the world.", "If I am a millionaire, I will travel the world.", "I wish I was a millionaire."],
+        "answer": "If I were a millionaire, I would travel the world.",
+        "hint": "The subjunctive mood is used for hypothetical or contrary-to-fact statements."
+    },
+    {
+        "question": "What is the difference between a simple, compound, and complex sentence?",
+        "options": ["Simple has one clause, compound has two or more independent clauses, and complex has one independent and one or more dependent clauses.", "Simple has one clause, compound has one dependent clause, and complex has two independent clauses.", "Simple has a subject and verb, compound has a subject and two verbs, and complex has a subject and one verb.", "They are different names for the same thing."],
+        "answer": "Simple has one clause, compound has two or more independent clauses, and complex has one independent and one or more dependent clauses.",
+        "hint": "Look at the number and type of clauses in each."
+    },
+    {
+        "question": "What is the rhetorical device of using a part to represent the whole, as in 'all hands on deck'?",
+        "options": ["Metonymy", "Synecdoche", "Allusion", "Irony"],
+        "answer": "Synecdoche",
+        "hint": "A type of metonymy where a part stands for the whole or vice-versa."
+    },
+    {
+        "question": "Identify the type of sentence structure: 'Although he was late, he still managed to finish the race.'",
+        "options": ["Simple", "Compound", "Complex", "Compound-complex"],
+        "answer": "Complex",
+        "hint": "This sentence contains an independent clause and a subordinate clause."
+    },
+    {
+        "question": "Which sentence uses the passive voice correctly?",
+        "options": ["The ball was thrown by the pitcher.", "The pitcher threw the ball.", "The ball flew to the outfield.", "He caught the ball."],
+        "answer": "The ball was thrown by the pitcher.",
+        "hint": "The subject ('The ball') is receiving the action."
+    },
+    {
+        "question": "What is the difference between 'lie' (to recline) and 'lay' (to put something down)?",
+        "options": ["'Lie' is transitive, 'lay' is intransitive.", "'Lie' is intransitive, 'lay' is transitive.", "They are interchangeable.", "'Lie' is for objects, 'lay' is for people."],
+        "answer": "'Lie' is intransitive, 'lay' is transitive.",
+        "hint": "A transitive verb needs a direct object to make sense."
+    },
+    {
+        "question": "Which of these correctly uses a hyphen?",
+        "options": ["a well known actor", "a well-known actor", "a well-known, actor", "a well known-actor"],
+        "answer": "a well-known actor",
+        "hint": "A compound adjective before a noun needs a hyphen."
+    },
+    {
+        "question": "What is the literary term for a sudden, dramatic change in a story, often a moment of realization?",
+        "options": ["Climax", "Foreshadowing", "Anagnorisis", "Catharsis"],
+        "answer": "Anagnorisis",
+        "hint": "Think of the moment a character discovers a hidden identity or truth."
+    },
+    {
+        "question": "Which of the following is a run-on sentence?",
+        "options": ["I went to the store, and I bought milk.", "I went to the store I bought milk.", "After I went to the store, I bought milk.", "I went to the store; I bought milk."],
+        "answer": "I went to the store I bought milk.",
+        "hint": "This sentence improperly joins two independent clauses without a conjunction or punctuation."
+    },
+    {
+        "question": "What is a 'zeugma'?",
+        "options": ["A figure of speech where one word (usually a verb) applies to two others in different senses.", "A type of rhyme.", "A character flaw.", "A type of plot device."],
+        "answer": "A figure of speech where one word (usually a verb) applies to two others in different senses.",
+        "hint": "An example is 'He lost his coat and his temper'."
+    },
+    {
+        "question": "What is a 'soliloquy' in a play?",
+        "options": ["A speech between two characters.", "A speech delivered by a character alone on stage to express their thoughts.", "A humorous speech.", "A long speech to the audience."],
+        "answer": "A speech delivered by a character alone on stage to express their thoughts.",
+        "hint": "Hamlet's 'To be or not to be' is a famous example."
+    },
+    {
+        "question": "Which of these is the correct use of an apostrophe to show possession?",
+        "options": ["The dogs' bone", "The dog's bone", "The dogs bone", "The dog's' bone"],
+        "answer": "The dog's bone",
+        "hint": "The apostrophe and 's' ('s) is used for a single possessor."
+    },
+    {
+        "question": "What is a 'satire'?",
+        "options": ["A serious play.", "A literary genre that uses humor, irony, or exaggeration to expose and criticize people's stupidity or vices.", "A type of fiction story.", "A poem about nature."],
+        "answer": "A literary genre that uses humor, irony, or exaggeration to expose and criticize people's stupidity or vices.",
+        "hint": "Think of shows or movies that mock social or political issues."
+    },
+    {
+        "question": "In formal writing, which of these is correct?",
+        "options": ["its", "it's", "its'", "its's"],
+        "answer": "its",
+        "hint": "The possessive pronoun 'its' does not have an apostrophe."
+    },
+    {
+        "question": "Which of the following is a compound-complex sentence?",
+        "options": ["He ran fast and he caught the bus.", "Because he ran fast, he caught the bus.", "He ran fast, and he caught the bus that was about to leave.", "He ran fast, and he caught the bus and the train."],
+        "answer": "He ran fast, and he caught the bus that was about to leave.",
+        "hint": "A compound-complex sentence has two or more independent clauses and at least one subordinate clause."
+    },
+    {
+        "question": "What is an 'oxymoron'?",
+        "options": ["A statement that seems self-contradictory but contains a deeper truth.", "A figure of speech in which two opposite ideas are joined to create an effect.", "An exaggeration for emphasis.", "A comparison using 'like' or 'as'."],
+        "answer": "A figure of speech in which two opposite ideas are joined to create an effect.",
+        "hint": "Examples include 'jumbo shrimp' or 'deafening silence'."
+    },
+    {
+        "question": "What is a 'homograph'?",
+        "options": ["Words that sound the same but are spelled differently.", "Words that have the same spelling but different meanings and pronunciations.", "Words that have the same spelling and meaning.", "Words that are the same length."],
+        "answer": "Words that have the same spelling but different meanings and pronunciations.",
+        "hint": "Think of the word 'bow' (a ribbon) versus 'bow' (to bend at the waist)."
+    }
+]

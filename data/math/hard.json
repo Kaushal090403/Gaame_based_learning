@@ -1,0 +1,222 @@
+[
+    {
+        "question": "Solve for x: 2x + 3 = 11",
+        "options": [
+            "4",
+            "3",
+            "5",
+            "6"
+        ],
+        "answer": "4",
+        "explanation": "The correct answer is '4' because it best fits the question."
+    },
+    {
+        "question": "What is the square root of 169?",
+        "options": [
+            "12",
+            "13",
+            "14",
+            "15"
+        ],
+        "answer": "13",
+        "explanation": "The correct answer is '13' because it best fits the question."
+    },
+    {
+        "question": "If a triangle has angles 40\u00c2\u00b0 and 70\u00c2\u00b0, what is the third angle?",
+        "options": [
+            "70\u00c2\u00b0",
+            "60\u00c2\u00b0",
+            "90\u00c2\u00b0",
+            "80\u00c2\u00b0"
+        ],
+        "answer": "70\u00c2\u00b0",
+        "explanation": "The correct answer is '70\u00c2\u00b0' because it best fits the question."
+    },
+    {
+        "question": "Simplify: (3x + 4x) - 2x",
+        "options": [
+            "7x",
+            "5x",
+            "6x",
+            "4x"
+        ],
+        "answer": "5x",
+        "explanation": "The correct answer is '5x' because it best fits the question."
+    },
+    {
+        "question": "Find the area of a circle with radius 7 cm (\u00cf\u20ac = 3.14)",
+        "options": [
+            "153.86",
+            "150",
+            "144",
+            "160"
+        ],
+        "answer": "153.86",
+        "explanation": "The correct answer is '153.86' because it best fits the question."
+    },
+    {
+        "question": "What is the cube root of 64?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "answer": "4",
+        "explanation": "The correct answer is '4' because it best fits the question."
+    },
+    {
+        "question": "What is the value of x in: x\u00c2\u00b2 = 81?",
+        "options": [
+            "7",
+            "9",
+            "8",
+            "6"
+        ],
+        "answer": "9",
+        "explanation": "The correct answer is '9' because it best fits the question."
+    },
+    {
+        "question": "Solve: 3x - 7 = 2x + 5",
+        "options": [
+            "10",
+            "12",
+            "11",
+            "8"
+        ],
+        "answer": "12",
+        "explanation": "The correct answer is '12' because it best fits the question."
+    },
+    {
+        "question": "What is 25% of 320?",
+        "options": [
+            "80",
+            "75",
+            "70",
+            "60"
+        ],
+        "answer": "80",
+        "explanation": "The correct answer is '80' because it best fits the question."
+    },
+    {
+        "question": "If speed = 60 km/h and time = 2.5 hours, what is the distance?",
+        "options": [
+            "150 km",
+            "140 km",
+            "160 km",
+            "180 km"
+        ],
+        "answer": "150 km",
+        "explanation": "The correct answer is '150 km' because it best fits the question."
+    },
+    {
+        "question": "What is the value of x in the equation 3x - 7 = 11?",
+        "options": [
+            "5",
+            "6",
+            "7",
+            "4"
+        ],
+        "answer": "6",
+        "explanation": "The correct answer is '6' because it best fits the question."
+    },
+    {
+        "question": "If a triangle has sides of 5 cm, 12 cm, and 13 cm, what type is it?",
+        "options": [
+            "Scalene",
+            "Equilateral",
+            "Isosceles",
+            "Right-angled"
+        ],
+        "answer": "Right-angled",
+        "explanation": "The correct answer is 'Right-angled' because it best fits the question."
+    },
+    {
+        "question": "What is the area of a circle with radius 7 cm? (Use \u00cf\u20ac = 22/7)",
+        "options": [
+            "154 cm\u00c2\u00b2",
+            "144 cm\u00c2\u00b2",
+            "164 cm\u00c2\u00b2",
+            "134 cm\u00c2\u00b2"
+        ],
+        "answer": "154 cm\u00c2\u00b2",
+        "explanation": "The correct answer is '154 cm\u00c2\u00b2' because it best fits the question."
+    },
+    {
+        "question": "Solve: \u00e2\u02c6\u0161144",
+        "options": [
+            "12",
+            "14",
+            "10",
+            "11"
+        ],
+        "answer": "12",
+        "explanation": "The correct answer is '12' because it best fits the question."
+    },
+    {
+        "question": "What is the volume of a cube with side length 4 cm?",
+        "options": [
+            "64 cm\u00c2\u00b3",
+            "16 cm\u00c2\u00b3",
+            "48 cm\u00c2\u00b3",
+            "36 cm\u00c2\u00b3"
+        ],
+        "answer": "64 cm\u00c2\u00b3",
+        "explanation": "The correct answer is '64 cm\u00c2\u00b3' because it best fits the question."
+    },
+    {
+        "question": "Convert 3/4 into percentage.",
+        "options": [
+            "75%",
+            "50%",
+            "80%",
+            "60%"
+        ],
+        "answer": "75%",
+        "explanation": "The correct answer is '75%' because it best fits the question."
+    },
+    {
+        "question": "What is the LCM of 8 and 12?",
+        "options": [
+            "24",
+            "12",
+            "36",
+            "16"
+        ],
+        "answer": "24",
+        "explanation": "The correct answer is '24' because it best fits the question."
+    },
+    {
+        "question": "If the perimeter of a square is 24 cm, what is the length of one side?",
+        "options": [
+            "6 cm",
+            "4 cm",
+            "8 cm",
+            "12 cm"
+        ],
+        "answer": "6 cm",
+        "explanation": "The correct answer is '6 cm' because it best fits the question."
+    },
+    {
+        "question": "What is 25% of 320?",
+        "options": [
+            "80",
+            "60",
+            "100",
+            "90"
+        ],
+        "answer": "80",
+        "explanation": "The correct answer is '80' because it best fits the question."
+    },
+    {
+        "question": "A shopkeeper gives 10% discount on \u00e2\u201a\u00b9200. What is the discount?",
+        "options": [
+            "\u00e2\u201a\u00b920",
+            "\u00e2\u201a\u00b910",
+            "\u00e2\u201a\u00b925",
+            "\u00e2\u201a\u00b930"
+        ],
+        "answer": "\u00e2\u201a\u00b920",
+        "explanation": "The correct answer is '\u00e2\u201a\u00b920' because it best fits the question."
+    }
+]

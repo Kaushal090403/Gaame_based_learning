@@ -1,0 +1,222 @@
+[
+    {
+        "question": "Identify the figure of speech: 'The wind whispered through the trees.'",
+        "options": [
+            "Simile",
+            "Metaphor",
+            "Personification",
+            "Alliteration"
+        ],
+        "answer": "Personification",
+        "explanation": "The correct answer is 'Personification' because it best fits the question."
+    },
+    {
+        "question": "What is the meaning of the idiom 'beat around the bush'?",
+        "options": [
+            "Beating something",
+            "Avoiding the main topic",
+            "Talking about plants",
+            "Fighting"
+        ],
+        "answer": "Avoiding the main topic",
+        "explanation": "The correct answer is 'Avoiding the main topic' because it best fits the question."
+    },
+    {
+        "question": "Select the sentence with correct subject-verb agreement.",
+        "options": [
+            "She walk to school.",
+            "He go to school.",
+            "She walks to school.",
+            "They walks to school."
+        ],
+        "answer": "She walks to school.",
+        "explanation": "The correct answer is 'She walks to school.' because it best fits the question."
+    },
+    {
+        "question": "Choose the correct passive voice: 'He writes a letter.'",
+        "options": [
+            "A letter is written by him.",
+            "A letter was written by him.",
+            "A letter wrote by him.",
+            "He wrote a letter."
+        ],
+        "answer": "A letter is written by him.",
+        "explanation": "The correct answer is 'A letter is written by him.' because it best fits the question."
+    },
+    {
+        "question": "Identify the clause: 'Although he was tired, he finished his work.'",
+        "options": [
+            "he finished his work",
+            "Although he was tired",
+            "tired",
+            "Although"
+        ],
+        "answer": "Although he was tired",
+        "explanation": "The correct answer is 'Although he was tired' because it best fits the question."
+    },
+    {
+        "question": "What type of sentence is this: 'Please close the door.'",
+        "options": [
+            "Declarative",
+            "Interrogative",
+            "Imperative",
+            "Exclamatory"
+        ],
+        "answer": "Imperative",
+        "explanation": "The correct answer is 'Imperative' because it best fits the question."
+    },
+    {
+        "question": "Which is a complex sentence?",
+        "options": [
+            "He went to the store and bought milk.",
+            "Because it was raining, we stayed inside.",
+            "She likes pizza.",
+            "I am tired."
+        ],
+        "answer": "Because it was raining, we stayed inside.",
+        "explanation": "The correct answer is 'Because it was raining, we stayed inside.' because it best fits the question."
+    },
+    {
+        "question": "Which of the following is an abstract noun?",
+        "options": [
+            "love",
+            "pen",
+            "apple",
+            "table"
+        ],
+        "answer": "love",
+        "explanation": "The correct answer is 'love' because it best fits the question."
+    },
+    {
+        "question": "What is the antonym of 'scarce'?",
+        "options": [
+            "rare",
+            "few",
+            "plentiful",
+            "limited"
+        ],
+        "answer": "plentiful",
+        "explanation": "The correct answer is 'plentiful' because it best fits the question."
+    },
+    {
+        "question": "Which word is a gerund?",
+        "options": [
+            "eating",
+            "eat",
+            "eaten",
+            "ate"
+        ],
+        "answer": "eating",
+        "explanation": "The correct answer is 'eating' because it best fits the question."
+    },
+    {
+        "question": "Identify the type of sentence: 'If it rains, we will cancel the trip.'",
+        "options": [
+            "Simple",
+            "Compound",
+            "Complex",
+            "Interrogative"
+        ],
+        "answer": "Complex",
+        "explanation": "The correct answer is 'Complex' because it best fits the question."
+    },
+    {
+        "question": "What is the meaning of the idiom 'a piece of cake'?",
+        "options": [
+            "A sweet item",
+            "A difficult task",
+            "An easy task",
+            "A confusing thing"
+        ],
+        "answer": "An easy task",
+        "explanation": "The correct answer is 'An easy task' because it best fits the question."
+    },
+    {
+        "question": "Identify the verb tense: 'He had been playing for two hours.'",
+        "options": [
+            "Present Perfect",
+            "Past Perfect Continuous",
+            "Future Perfect",
+            "Past Continuous"
+        ],
+        "answer": "Past Perfect Continuous",
+        "explanation": "The correct answer is 'Past Perfect Continuous' because it best fits the question."
+    },
+    {
+        "question": "Choose the sentence in passive voice:",
+        "options": [
+            "She is writing a letter.",
+            "A letter is being written by her.",
+            "She has written a letter.",
+            "She writes a letter."
+        ],
+        "answer": "A letter is being written by her.",
+        "explanation": "The correct answer is 'A letter is being written by her.' because it best fits the question."
+    },
+    {
+        "question": "Which is a complex sentence?",
+        "options": [
+            "He went to the store and bought milk.",
+            "Although it was late, he continued working.",
+            "She likes pizza.",
+            "I ran fast."
+        ],
+        "answer": "Although it was late, he continued working.",
+        "explanation": "The correct answer is 'Although it was late, he continued working.' because it best fits the question."
+    },
+    {
+        "question": "What is the correct indirect speech: She said, 'I am reading.'",
+        "options": [
+            "She said she was reading.",
+            "She says she was reading.",
+            "She said she is reading.",
+            "She says she is reading."
+        ],
+        "answer": "She said she was reading.",
+        "explanation": "The correct answer is 'She said she was reading.' because it best fits the question."
+    },
+    {
+        "question": "What is the synonym of 'magnificent'?",
+        "options": [
+            "tiny",
+            "ugly",
+            "grand",
+            "small"
+        ],
+        "answer": "grand",
+        "explanation": "The correct answer is 'grand' because it best fits the question."
+    },
+    {
+        "question": "Which of the following is an oxymoron?",
+        "options": [
+            "Bitter sweet",
+            "Tall tree",
+            "Fast runner",
+            "Happy child"
+        ],
+        "answer": "Bitter sweet",
+        "explanation": "The correct answer is 'Bitter sweet' because it best fits the question."
+    },
+    {
+        "question": "What is a gerund?",
+        "options": [
+            "A type of noun",
+            "A verb form ending in -ing used as a noun",
+            "An adjective",
+            "An adverb"
+        ],
+        "answer": "A verb form ending in -ing used as a noun",
+        "explanation": "The correct answer is 'A verb form ending in -ing used as a noun' because it best fits the question."
+    },
+    {
+        "question": "Identify the correct sentence:",
+        "options": [
+            "Each of the students have a pen.",
+            "Each of the students has a pen.",
+            "Each of the student have a pen.",
+            "Each student have pens."
+        ],
+        "answer": "Each of the students has a pen.",
+        "explanation": "The correct answer is 'Each of the students has a pen.' because it best fits the question."
+    }
+]

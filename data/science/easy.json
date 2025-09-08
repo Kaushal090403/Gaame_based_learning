@@ -1,0 +1,222 @@
+[
+    {
+        "question": "Which part of the plant makes food?",
+        "options": [
+            "Leaf",
+            "Root",
+            "Stem",
+            "Flower"
+        ],
+        "answer": "Leaf",
+        "explanation": "The correct answer is 'Leaf' because it best fits the question."
+    },
+    {
+        "question": "Which of the following is a gas?",
+        "options": [
+            "Oxygen",
+            "Water",
+            "Ice",
+            "Rock"
+        ],
+        "answer": "Oxygen",
+        "explanation": "The correct answer is 'Oxygen' because it best fits the question."
+    },
+    {
+        "question": "Which sense organ helps us see?",
+        "options": [
+            "Eyes",
+            "Ears",
+            "Nose",
+            "Tongue"
+        ],
+        "answer": "Eyes",
+        "explanation": "The correct answer is 'Eyes' because it best fits the question."
+    },
+    {
+        "question": "What do we breathe in to stay alive?",
+        "options": [
+            "Oxygen",
+            "Carbon Dioxide",
+            "Hydrogen",
+            "Nitrogen"
+        ],
+        "answer": "Oxygen",
+        "explanation": "The correct answer is 'Oxygen' because it best fits the question."
+    },
+    {
+        "question": "Which one is a solid?",
+        "options": [
+            "Rock",
+            "Air",
+            "Water",
+            "Juice"
+        ],
+        "answer": "Rock",
+        "explanation": "The correct answer is 'Rock' because it best fits the question."
+    },
+    {
+        "question": "Which object gives us light and heat?",
+        "options": [
+            "Moon",
+            "Sun",
+            "Earth",
+            "Mars"
+        ],
+        "answer": "Sun",
+        "explanation": "The correct answer is 'Sun' because it best fits the question."
+    },
+    {
+        "question": "Which animal is known as the 'King of the Jungle'?",
+        "options": [
+            "Tiger",
+            "Elephant",
+            "Lion",
+            "Zebra"
+        ],
+        "answer": "Lion",
+        "explanation": "The correct answer is 'Lion' because it best fits the question."
+    },
+    {
+        "question": "What do bees make?",
+        "options": [
+            "Milk",
+            "Honey",
+            "Butter",
+            "Wax"
+        ],
+        "answer": "Honey",
+        "explanation": "The correct answer is 'Honey' because it best fits the question."
+    },
+    {
+        "question": "Which part of your body helps you to smell?",
+        "options": [
+            "Nose",
+            "Eyes",
+            "Hands",
+            "Ears"
+        ],
+        "answer": "Nose",
+        "explanation": "The correct answer is 'Nose' because it best fits the question."
+    },
+    {
+        "question": "How many legs does a spider have?",
+        "options": [
+            "6",
+            "8",
+            "10",
+            "4"
+        ],
+        "answer": "8",
+        "explanation": "The correct answer is '8' because it best fits the question."
+    },
+    {
+        "question": "Which part of the plant grows underground?",
+        "options": [
+            "Leaf",
+            "Flower",
+            "Stem",
+            "Root"
+        ],
+        "answer": "Root",
+        "explanation": "The correct answer is 'Root' because it best fits the question."
+    },
+    {
+        "question": "Which planet do we live on?",
+        "options": [
+            "Mars",
+            "Jupiter",
+            "Earth",
+            "Venus"
+        ],
+        "answer": "Earth",
+        "explanation": "The correct answer is 'Earth' because it best fits the question."
+    },
+    {
+        "question": "Which body part helps us hear?",
+        "options": [
+            "Nose",
+            "Eyes",
+            "Ears",
+            "Tongue"
+        ],
+        "answer": "Ears",
+        "explanation": "The correct answer is 'Ears' because it best fits the question."
+    },
+    {
+        "question": "Which natural satellite orbits the Earth?",
+        "options": [
+            "Sun",
+            "Venus",
+            "Moon",
+            "Mars"
+        ],
+        "answer": "Moon",
+        "explanation": "The correct answer is 'Moon' because it best fits the question."
+    },
+    {
+        "question": "What is the color of leaves usually?",
+        "options": [
+            "Blue",
+            "Red",
+            "Green",
+            "Yellow"
+        ],
+        "answer": "Green",
+        "explanation": "The correct answer is 'Green' because it best fits the question."
+    },
+    {
+        "question": "What do cows give us?",
+        "options": [
+            "Wool",
+            "Milk",
+            "Silk",
+            "Eggs"
+        ],
+        "answer": "Milk",
+        "explanation": "The correct answer is 'Milk' because it best fits the question."
+    },
+    {
+        "question": "What do we call animals that eat both plants and meat?",
+        "options": [
+            "Carnivores",
+            "Omnivores",
+            "Herbivores",
+            "Vegetarians"
+        ],
+        "answer": "Omnivores",
+        "explanation": "The correct answer is 'Omnivores' because it best fits the question."
+    },
+    {
+        "question": "Which of these is not a sense organ?",
+        "options": [
+            "Eyes",
+            "Hands",
+            "Nose",
+            "Ears"
+        ],
+        "answer": "Hands",
+        "explanation": "The correct answer is 'Hands' because it best fits the question."
+    },
+    {
+        "question": "What do we wear in the rainy season?",
+        "options": [
+            "Socks",
+            "Umbrella",
+            "Sweater",
+            "Raincoat"
+        ],
+        "answer": "Raincoat",
+        "explanation": "The correct answer is 'Raincoat' because it best fits the question."
+    },
+    {
+        "question": "Which of these is not a living thing?",
+        "options": [
+            "Dog",
+            "Tree",
+            "Rock",
+            "Fish"
+        ],
+        "answer": "Rock",
+        "explanation": "The correct answer is 'Rock' because it best fits the question."
+    }
+]

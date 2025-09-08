@@ -1,0 +1,222 @@
+[
+    {
+        "question": "Which gas do plants release during photosynthesis?",
+        "options": [
+            "Oxygen",
+            "Carbon Dioxide",
+            "Nitrogen",
+            "Hydrogen"
+        ],
+        "answer": "Oxygen",
+        "explanation": "The correct answer is 'Oxygen' because it best fits the question."
+    },
+    {
+        "question": "Which organ pumps blood throughout the body?",
+        "options": [
+            "Lungs",
+            "Brain",
+            "Heart",
+            "Kidney"
+        ],
+        "answer": "Heart",
+        "explanation": "The correct answer is 'Heart' because it best fits the question."
+    },
+    {
+        "question": "What is the boiling point of water?",
+        "options": [
+            "100\u00c2\u00b0C",
+            "0\u00c2\u00b0C",
+            "50\u00c2\u00b0C",
+            "120\u00c2\u00b0C"
+        ],
+        "answer": "100\u00c2\u00b0C",
+        "explanation": "The correct answer is '100\u00c2\u00b0C' because it best fits the question."
+    },
+    {
+        "question": "Which planet is known as the Red Planet?",
+        "options": [
+            "Earth",
+            "Mars",
+            "Jupiter",
+            "Saturn"
+        ],
+        "answer": "Mars",
+        "explanation": "The correct answer is 'Mars' because it best fits the question."
+    },
+    {
+        "question": "What is the main source of energy for the Earth?",
+        "options": [
+            "The Moon",
+            "Electricity",
+            "The Sun",
+            "Wind"
+        ],
+        "answer": "The Sun",
+        "explanation": "The correct answer is 'The Sun' because it best fits the question."
+    },
+    {
+        "question": "What is the hardest natural substance found on Earth?",
+        "options": [
+            "Gold",
+            "Iron",
+            "Diamond",
+            "Stone"
+        ],
+        "answer": "Diamond",
+        "explanation": "The correct answer is 'Diamond' because it best fits the question."
+    },
+    {
+        "question": "Which organ helps humans breathe?",
+        "options": [
+            "Lungs",
+            "Liver",
+            "Stomach",
+            "Heart"
+        ],
+        "answer": "Lungs",
+        "explanation": "The correct answer is 'Lungs' because it best fits the question."
+    },
+    {
+        "question": "What is the chemical symbol for water?",
+        "options": [
+            "O2",
+            "H2O",
+            "CO2",
+            "NaCl"
+        ],
+        "answer": "H2O",
+        "explanation": "The correct answer is 'H2O' because it best fits the question."
+    },
+    {
+        "question": "Which force pulls objects toward Earth?",
+        "options": [
+            "Magnetism",
+            "Friction",
+            "Gravity",
+            "Electricity"
+        ],
+        "answer": "Gravity",
+        "explanation": "The correct answer is 'Gravity' because it best fits the question."
+    },
+    {
+        "question": "What do we call animals that eat only plants?",
+        "options": [
+            "Carnivores",
+            "Omnivores",
+            "Herbivores",
+            "Insectivores"
+        ],
+        "answer": "Herbivores",
+        "explanation": "The correct answer is 'Herbivores' because it best fits the question."
+    },
+    {
+        "question": "Which planet is known as the 'Blue Planet'?",
+        "options": [
+            "Mars",
+            "Earth",
+            "Uranus",
+            "Venus"
+        ],
+        "answer": "Earth",
+        "explanation": "The correct answer is 'Earth' because it best fits the question."
+    },
+    {
+        "question": "Which metal is liquid at room temperature?",
+        "options": [
+            "Iron",
+            "Gold",
+            "Mercury",
+            "Aluminum"
+        ],
+        "answer": "Mercury",
+        "explanation": "The correct answer is 'Mercury' because it best fits the question."
+    },
+    {
+        "question": "What is the process of water turning into vapor called?",
+        "options": [
+            "Condensation",
+            "Precipitation",
+            "Evaporation",
+            "Freezing"
+        ],
+        "answer": "Evaporation",
+        "explanation": "The correct answer is 'Evaporation' because it best fits the question."
+    },
+    {
+        "question": "Which vitamin is provided by sunlight?",
+        "options": [
+            "Vitamin A",
+            "Vitamin B",
+            "Vitamin C",
+            "Vitamin D"
+        ],
+        "answer": "Vitamin D",
+        "explanation": "The correct answer is 'Vitamin D' because it best fits the question."
+    },
+    {
+        "question": "What do we call the molten rock inside a volcano?",
+        "options": [
+            "Lava",
+            "Magma",
+            "Ash",
+            "Rock"
+        ],
+        "answer": "Magma",
+        "explanation": "The correct answer is 'Magma' because it best fits the question."
+    },
+    {
+        "question": "What is the basic unit of life?",
+        "options": [
+            "Tissue",
+            "Organ",
+            "Cell",
+            "Organism"
+        ],
+        "answer": "Cell",
+        "explanation": "The correct answer is 'Cell' because it best fits the question."
+    },
+    {
+        "question": "What part of the plant transports water?",
+        "options": [
+            "Leaf",
+            "Stem",
+            "Flower",
+            "Fruit"
+        ],
+        "answer": "Stem",
+        "explanation": "The correct answer is 'Stem' because it best fits the question."
+    },
+    {
+        "question": "Which gas do we exhale?",
+        "options": [
+            "Oxygen",
+            "Hydrogen",
+            "Carbon Dioxide",
+            "Nitrogen"
+        ],
+        "answer": "Carbon Dioxide",
+        "explanation": "The correct answer is 'Carbon Dioxide' because it best fits the question."
+    },
+    {
+        "question": "Which of the following causes water pollution?",
+        "options": [
+            "Planting trees",
+            "Throwing garbage in rivers",
+            "Recycling",
+            "Rainfall"
+        ],
+        "answer": "Throwing garbage in rivers",
+        "explanation": "The correct answer is 'Throwing garbage in rivers' because it best fits the question."
+    },
+    {
+        "question": "Which natural resource is used to generate hydroelectricity?",
+        "options": [
+            "Wind",
+            "Water",
+            "Coal",
+            "Sun"
+        ],
+        "answer": "Water",
+        "explanation": "The correct answer is 'Water' because it best fits the question."
+    }
+]

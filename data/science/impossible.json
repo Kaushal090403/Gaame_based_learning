@@ -1,0 +1,121 @@
+[{
+        "question": "What is the law of conservation of energy?",
+        "options": ["Energy can be created and destroyed.", "Energy can only be created.", "Energy cannot be created or destroyed, only transferred or transformed.", "Energy is always lost during a transformation."],
+        "answer": "Energy cannot be created or destroyed, only transferred or transformed.",
+        "hint": "This is a fundamental principle of physics."
+    },
+    {
+        "question": "What are the four main components of blood?",
+        "options": ["Plasma, red blood cells, white blood cells, platelets", "Water, oxygen, glucose, carbon dioxide", "Heart, lungs, brain, stomach", "Arteries, veins, capillaries, plasma"],
+        "answer": "Plasma, red blood cells, white blood cells, platelets",
+        "hint": "One of these is responsible for clotting."
+    },
+    {
+        "question": "Explain the difference between weather and climate.",
+        "options": ["Weather is long-term, climate is short-term.", "Weather is what you see outside today; climate is the average weather over a long time.", "Weather is global, climate is local.", "They are the same thing."],
+        "answer": "Weather is what you see outside today; climate is the average weather over a long time.",
+        "hint": "Think of it this way: 'Climate is what you expect, weather is what you get.'"
+    },
+    {
+        "question": "What is the function of the ribosome in a cell?",
+        "options": ["To produce energy.", "To store genetic information.", "To synthesize proteins.", "To remove waste."],
+        "answer": "To synthesize proteins.",
+        "hint": "Ribosomes are often called the 'protein factories' of the cell."
+    },
+    {
+        "question": "What is the law of conservation of energy?",
+        "options": ["Energy can be created and destroyed.", "Energy can only be created.", "Energy cannot be created or destroyed, only transferred or transformed.", "Energy is always lost during a transformation."],
+        "answer": "Energy cannot be created or destroyed, only transferred or transformed.",
+        "hint": "This is a fundamental principle of physics."
+    },
+    {
+        "question": "What is the process of a plant releasing water vapor through its leaves called?",
+        "options": ["Photosynthesis", "Respiration", "Transpiration", "Evaporation"],
+        "answer": "Transpiration",
+        "hint": "It's like sweating for plants."
+    },
+    {
+        "question": "What is the name of the scale used to measure the intensity of an earthquake?",
+        "options": ["Celsius scale", "Richter scale", "Mohs scale", "Fahrenheit scale"],
+        "answer": "Richter scale",
+        "hint": "It's a logarithmic scale."
+    },
+    {
+        "question": "Which of these is a characteristic of a non-living thing?",
+        "options": ["It can reproduce.", "It can grow and develop.", "It does not need energy.", "It responds to its environment."],
+        "answer": "It does not need energy.",
+        "hint": "Living things all require energy to function."
+    },
+    {
+        "question": "What is the function of the kidneys in the human body?",
+        "options": ["To pump blood.", "To filter waste from the blood.", "To digest food.", "To absorb nutrients."],
+        "answer": "To filter waste from the blood.",
+        "hint": "They produce urine."
+    },
+    {
+        "question": "What are the two main types of cell division?",
+        "options": ["Mitosis and Photosynthesis", "Meiosis and Respiration", "Mitosis and Meiosis", "Mitosis and Osmosis"],
+        "answer": "Mitosis and Meiosis",
+        "hint": "One is for growth and repair, the other is for reproduction."
+    },
+    {
+        "question": "What is the difference between a mixture and a compound?",
+        "options": ["A mixture can be separated physically, a compound cannot.", "A mixture has a fixed ratio, a compound does not.", "A mixture is always solid, a compound is always liquid.", "They are the same."],
+        "answer": "A mixture can be separated physically, a compound cannot.",
+        "hint": "Think of salt water versus water."
+    },
+    {
+        "question": "What is the main function of the cell membrane?",
+        "options": ["To produce energy.", "To store genetic information.", "To control what enters and leaves the cell.", "To provide structural support."],
+        "answer": "To control what enters and leaves the cell.",
+        "hint": "It acts like a gatekeeper for the cell."
+    },
+    {
+        "question": "Which of the following is an example of a physical change?",
+        "options": ["Burning wood", "Baking a cake", "Melting ice", "Rusting iron"],
+        "answer": "Melting ice",
+        "hint": "The substance's chemical composition does not change."
+    },
+    {
+        "question": "What are the three components of a healthy soil?",
+        "options": ["Sand, silt, and clay", "Water, air, and rocks", "Nutrients, minerals, and gases", "Organic matter, minerals, air, and water"],
+        "answer": "Organic matter, minerals, air, and water",
+        "hint": "It's a mix of living and non-living components."
+    },
+    {
+        "question": "Which part of the plant is responsible for photosynthesis?",
+        "options": ["Roots", "Stem", "Leaves", "Flowers"],
+        "answer": "Leaves",
+        "hint": "They contain the green pigment chlorophyll."
+    },
+    {
+        "question": "What is the formula for calculating density?",
+        "options": ["Density = mass × volume", "Density = mass / volume", "Density = volume / mass", "Density = force × area"],
+        "answer": "Density = mass / volume",
+        "hint": "It's a measure of how much stuff is packed into a space."
+    },
+    {
+        "question": "Which of the following is a result of the Earth's rotation?",
+        "options": ["Seasons", "Tides", "Day and night", "Moon phases"],
+        "answer": "Day and night",
+        "hint": "The Earth spins on its axis."
+    },
+    {
+        "question": "What is the function of the kidneys in the human body?",
+        "options": ["To pump blood.", "To filter waste from the blood.", "To digest food.", "To absorb nutrients."],
+        "answer": "To filter waste from the blood.",
+        "hint": "They produce urine."
+    },
+    {
+        "question": "What are the two main types of cell division?",
+        "options": ["Mitosis and Photosynthesis", "Meiosis and Respiration", "Mitosis and Meiosis", "Mitosis and Osmosis"],
+        "answer": "Mitosis and Meiosis",
+        "hint": "One is for growth and repair, the other is for reproduction."
+    },
+    {
+        "question": "Which of the following is a physical property of matter?",
+        "options": ["Reactivity", "Flammability", "Rusting", "Boiling point"],
+        "answer": "Boiling point",
+        "hint": "A physical property can be observed without changing the substance's chemical composition."
+    }
+]

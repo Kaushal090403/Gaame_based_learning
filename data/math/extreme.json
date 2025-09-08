@@ -1,0 +1,121 @@
+[{
+        "question": "What is the square root of 144?",
+        "options": ["10", "12", "72", "14"],
+        "answer": "12",
+        "hint": "What number, multiplied by itself, equals 144?"
+    },
+    {
+        "question": "If you flip a coin and roll a six-sided die, what is the probability of getting a heads and an even number?",
+        "options": ["1/2", "1/6", "1/4", "1/12"],
+        "answer": "1/4",
+        "hint": "The probability of getting heads is 1/2. The probability of an even number is 3/6 or 1/2. Multiply the probabilities."
+    },
+    {
+        "question": "What is the value of x if $4x - 7 = 13$?",
+        "options": ["3", "5", "6", "8"],
+        "answer": "5",
+        "hint": "First, add 7 to both sides, then divide by 4."
+    },
+    {
+        "question": "How many millimeters are in 3.5 centimeters?",
+        "options": ["350", "35", "3.5", "0.35"],
+        "answer": "35",
+        "hint": "There are 10 millimeters in 1 centimeter."
+    },
+    {
+        "question": "What is the product of 0.5 and 0.05?",
+        "options": ["2.5", "0.25", "0.025", "0.55"],
+        "answer": "0.025",
+        "hint": "Multiply the numbers as if they were whole numbers, then count the decimal places."
+    },
+    {
+        "question": "What is the area of a circle with a radius of 7?",
+        "options": ["$49\\pi$", "$14\\pi$", "$7\\pi$", "$14$"],
+        "answer": "$49\\pi$",
+        "hint": "The formula for the area of a circle is $A = \\pi r^2$."
+    },
+    {
+        "question": "A box contains 12 red balls and 8 blue balls. What is the ratio of red balls to blue balls in simplest form?",
+        "options": ["12:8", "3:2", "8:12", "4:3"],
+        "answer": "3:2",
+        "hint": "Divide both numbers in the ratio by their greatest common divisor."
+    },
+    {
+        "question": "What is the value of $8^2 + 6^2$?",
+        "options": ["100", "28", "14", "64"],
+        "answer": "100",
+        "hint": "Calculate the square of each number and then add them together."
+    },
+    {
+        "question": "If a triangle has angles of 45° and 90°, what is the measure of the third angle?",
+        "options": ["45°", "60°", "30°", "90°"],
+        "answer": "45°",
+        "hint": "The sum of the angles in a triangle is 180°."
+    },
+    {
+        "question": "What is the volume of a cube with a side length of 4cm?",
+        "options": ["16 cm³", "32 cm³", "64 cm³", "48 cm³"],
+        "answer": "64 cm³",
+        "hint": "The volume of a cube is side length cubed ($s^3$)."
+    },
+    {
+        "question": "What is the prime factorization of 72?",
+        "options": ["$2 \\times 3 \\times 12$", "$2^3 \\times 3^2$", "$2 \\times 3 \\times 4 \\times 3$", "$8 \\times 9$"],
+        "answer": "$2^3 \\times 3^2$",
+        "hint": "Break down the number into its prime factors."
+    },
+    {
+        "question": "If a shirt costs $40 and is on sale for 25% off, what is the new price?",
+        "options": ["$10", "$25", "$30", "$35"],
+        "answer": "$30",
+        "hint": "Calculate 25% of $40 and subtract it from the original price."
+    },
+    {
+        "question": "Simplify the expression: $3x + 5y - x + 2y$",
+        "options": ["$2x + 7y$", "$3x + 7y$", "$4x + 7y$", "$2x - 3y$"],
+        "answer": "$2x + 7y$",
+        "hint": "Combine like terms."
+    },
+    {
+        "question": "What is the value of $\\pi$ (pi) to two decimal places?",
+        "options": ["3.1", "3.14", "3.15", "3.2"],
+        "answer": "3.14",
+        "hint": "This is a common mathematical constant."
+    },
+    {
+        "question": "A recipe requires 1/2 cup of milk. If you want to make a double batch, how much milk do you need?",
+        "options": ["1 cup", "1/4 cup", "2 cups", "3/4 cup"],
+        "answer": "1 cup",
+        "hint": "Multiply the original amount by 2."
+    },
+    {
+        "question": "What is the average of the numbers 10, 15, 20, and 25?",
+        "options": ["15", "17.5", "20", "70"],
+        "answer": "17.5",
+        "hint": "Add the numbers and divide by how many there are."
+    },
+    {
+        "question": "What is the mode of the following set of numbers: {5, 8, 5, 12, 18, 8, 5}?",
+        "options": ["8", "12", "5", "18"],
+        "answer": "5",
+        "hint": "The mode is the number that appears most frequently in a data set."
+    },
+    {
+        "question": "A bus travels 180 miles in 3 hours. What is its average speed?",
+        "options": ["50 mph", "60 mph", "70 mph", "90 mph"],
+        "answer": "60 mph",
+        "hint": "Speed equals distance divided by time."
+    },
+    {
+        "question": "What is the value of 5! (5 factorial)?",
+        "options": ["15", "25", "100", "120"],
+        "answer": "120",
+        "hint": "A factorial is the product of an integer and all the integers below it."
+    },
+    {
+        "question": "What is the circumference of a circle with a diameter of 10?",
+        "options": ["$5\\pi$", "$10\\pi$", "$20\\pi$", "$100\\pi$"],
+        "answer": "$10\\pi$",
+        "hint": "Circumference is calculated using the formula $C = \\pi d$."
+    }
+]

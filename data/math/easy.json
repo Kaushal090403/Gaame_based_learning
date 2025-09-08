@@ -1,0 +1,222 @@
+[
+    {
+        "question": "What is 2 + 3?",
+        "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+        ],
+        "answer": "5",
+        "explanation": "The correct answer is '5' because it best fits the question."
+    },
+    {
+        "question": "What is 7 - 4?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "answer": "3",
+        "explanation": "The correct answer is '3' because it best fits the question."
+    },
+    {
+        "question": "What is 5 \u00c3\u2014 2?",
+        "options": [
+            "10",
+            "12",
+            "8",
+            "7"
+        ],
+        "answer": "10",
+        "explanation": "The correct answer is '10' because it best fits the question."
+    },
+    {
+        "question": "What is 9 \u00c3\u00b7 3?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "6"
+        ],
+        "answer": "3",
+        "explanation": "The correct answer is '3' because it best fits the question."
+    },
+    {
+        "question": "What is the next number in the pattern: 2, 4, 6, __?",
+        "options": [
+            "7",
+            "8",
+            "10",
+            "6"
+        ],
+        "answer": "8",
+        "explanation": "The correct answer is '8' because it best fits the question."
+    },
+    {
+        "question": "What is the value of 10 + 10?",
+        "options": [
+            "20",
+            "30",
+            "15",
+            "10"
+        ],
+        "answer": "20",
+        "explanation": "The correct answer is '20' because it best fits the question."
+    },
+    {
+        "question": "Which number is greater: 14 or 19?",
+        "options": [
+            "14",
+            "19",
+            "equal",
+            "none"
+        ],
+        "answer": "19",
+        "explanation": "The correct answer is '19' because it best fits the question."
+    },
+    {
+        "question": "What is 0 + 5?",
+        "options": [
+            "0",
+            "5",
+            "1",
+            "10"
+        ],
+        "answer": "5",
+        "explanation": "The correct answer is '5' because it best fits the question."
+    },
+    {
+        "question": "What is 3 + 6?",
+        "options": [
+            "9",
+            "8",
+            "7",
+            "6"
+        ],
+        "answer": "9",
+        "explanation": "The correct answer is '9' because it best fits the question."
+    },
+    {
+        "question": "What is 8 - 3?",
+        "options": [
+            "5",
+            "6",
+            "4",
+            "3"
+        ],
+        "answer": "5",
+        "explanation": "The correct answer is '5' because it best fits the question."
+    },
+    {
+        "question": "What is 6 + 4?",
+        "options": [
+            "10",
+            "9",
+            "8",
+            "11"
+        ],
+        "answer": "10",
+        "explanation": "The correct answer is '10' because it best fits the question."
+    },
+    {
+        "question": "What is 10 - 2?",
+        "options": [
+            "8",
+            "7",
+            "6",
+            "9"
+        ],
+        "answer": "8",
+        "explanation": "The correct answer is '8' because it best fits the question."
+    },
+    {
+        "question": "What is 3 \u00c3\u2014 3?",
+        "options": [
+            "6",
+            "9",
+            "8",
+            "7"
+        ],
+        "answer": "9",
+        "explanation": "The correct answer is '9' because it best fits the question."
+    },
+    {
+        "question": "What is 12 \u00c3\u00b7 4?",
+        "options": [
+            "4",
+            "3",
+            "2",
+            "5"
+        ],
+        "answer": "3",
+        "explanation": "The correct answer is '3' because it best fits the question."
+    },
+    {
+        "question": "What is the smallest number?",
+        "options": [
+            "5",
+            "0",
+            "1",
+            "9"
+        ],
+        "answer": "0",
+        "explanation": "The correct answer is '0' because it best fits the question."
+    },
+    {
+        "question": "What comes next: 5, 10, 15, ___?",
+        "options": [
+            "20",
+            "25",
+            "30",
+            "35"
+        ],
+        "answer": "20",
+        "explanation": "The correct answer is '20' because it best fits the question."
+    },
+    {
+        "question": "Which number is even?",
+        "options": [
+            "3",
+            "5",
+            "6",
+            "7"
+        ],
+        "answer": "6",
+        "explanation": "The correct answer is '6' because it best fits the question."
+    },
+    {
+        "question": "What is 2 more than 9?",
+        "options": [
+            "11",
+            "12",
+            "10",
+            "13"
+        ],
+        "answer": "11",
+        "explanation": "The correct answer is '11' because it best fits the question."
+    },
+    {
+        "question": "What is 7 + 2?",
+        "options": [
+            "9",
+            "10",
+            "8",
+            "7"
+        ],
+        "answer": "9",
+        "explanation": "The correct answer is '9' because it best fits the question."
+    },
+    {
+        "question": "What is 1 less than 6?",
+        "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+        ],
+        "answer": "5",
+        "explanation": "The correct answer is '5' because it best fits the question."
+    }
+]

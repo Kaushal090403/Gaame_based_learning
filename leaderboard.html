@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard - Game-Based Learning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <style>
+        /* Additional theme support styles */
+        
+        body.theme-space {
+            background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+            color: #fff;
+        }
+        
+        body.theme-jungle {
+            background: linear-gradient(135deg, #134e4a 0%, #065f46 100%);
+            color: #d1fae5;
+        }
+        
+        body.theme-underwater {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%);
+            color: #dbeafe;
+        }
+        
+        body.theme-desert {
+            background: linear-gradient(135deg, #c19a6b 0%, #e5c494 100%);
+            color: #5c3e21;
+        }
+        
+        body.theme-forest {
+            background: linear-gradient(135deg, #22543d 0%, #2d5a3d 100%);
+            color: #f0fff0;
+        }
+        
+        .progress-section {
+            background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .overall-section {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        
+        .section-header h2 {
+            margin: 0 0 5px 0;
+            font-size: 1.5em;
+        }
+        
+        .section-header p {
+            margin: 0;
+            opacity: 0.9;
+            font-size: 0.9em;
+        }
+        
+        .personal-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .stat-card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 1.8em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        
+        .table-container {
+            margin-bottom: 30px;
+        }
+        
+        .empty-state {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0, 0, 0, 0.05);
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .empty-state-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        
+        .empty-state h3 {
+            color: #666;
+            margin-bottom: 10px;
+        }
+        
+        .empty-state p {
+            color: #888;
+            margin-bottom: 20px;
+        }
+        
+        .start-quiz-btn {
+            background: linear-gradient(135deg, #007bff, #0056b3);
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: transform 0.2s;
+        }
+        
+        .start-quiz-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+        }
+        
+        body.dark .progress-section {
+            background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+        }
+        
+        body.dark .overall-section {
+            background: linear-gradient(135deg, #2d5a3d 0%, #38a169 100%);
+        }
+        
+        body.dark .empty-state {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        
+        body.dark .empty-state h3 {
+            color: #ccc;
+        }
+        
+        body.dark .empty-state p {
+            color: #aaa;
+        }
+        
+        #personalTable {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            color: #333;
+        }
+        
+        #personalTable th,
+        #personalTable td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+        
+        #personalTable th {
+            background-color: #007bff;
+            color: white;
+        }
+        
+        #personalTable tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        #personalTable tr:hover {
+            background-color: #f1f1f1;
+        }
+        
+        body.dark #personalTable {
+            background-color: #1a1a1a;
+            color: #fff;
+        }
+        
+        body.dark #personalTable th {
+            background-color: #0056b3;
+        }
+        
+        body.dark #personalTable tr:nth-child(even) {
+            background-color: #2a2a2a;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="particles-js" style="position: fixed; z-index: -1; width: 100%; height: 100%;"></div>
+
+    <div class="leaderboard-container">
+        <header>
+            <h1>🏆 Leaderboard Dashboard</h1>
+            <p>Track your progress and compete with other learners!</p>
+        </header>
+
+        <!-- Current User Info -->
+        <div class="user-welcome" style="margin-bottom: 20px;">
+            <h3>Welcome back, <span id="current-user-avatar">👤</span> <span id="current-user-name">Guest</span>!</h3>
+            <p>Your learning journey continues here.</p>
+        </div>
+
+        <!-- Personal Progress Section -->
+        <div class="progress-section">
+            <div class="section-header">
+                <h2>📈 Your Personal Progress</h2>
+                <p>Track your individual performance and improvement</p>
+            </div>
+
+            <div class="personal-stats" id="personal-stats" style="display: none;">
+                <div class="stat-card">
+                    <div class="stat-value" id="personal-total">0</div>
+                    <div class="stat-label">Total Attempts</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="personal-average">0.0</div>
+                    <div class="stat-label">Average Score</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="personal-best">0</div>
+                    <div class="stat-label">Best Score</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="personal-perfect">0</div>
+                    <div class="stat-label">Perfect Scores</div>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table id="personalTable" style="display: none;">
+                    <thead>
+                        <tr>
+                            <th>Attempt</th>
+                            <th>Subject</th>
+                            <th>Level</th>
+                            <th>Score</th>
+                            <th>Performance</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Personal data will be loaded here -->
+                    </tbody>
+                </table>
+
+                <div id="personal-empty-state" class="empty-state">
+                    <div class="empty-state-icon">🎯</div>
+                    <h3>Start Your Learning Journey!</h3>
+                    <p>You haven't taken any quizzes yet. Complete your first quiz to see your progress here.</p>
+                    <a href="index.html" class="start-quiz-btn">🚀 Take Your First Quiz</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Overall Leaderboard Section -->
+        <div class="overall-section">
+            <div class="section-header">
+                <h2>🌟 Global Leaderboard</h2>
+                <p>See how you rank against all learners</p>
+            </div>
+        </div>
+
+        <div class="leaderboard-filters">
+            <select id="subjectFilter">
+                <option value="">All Subjects</option>
+                <option value="Math">📊 Math</option>
+                <option value="Science">🔬 Science</option>
+                <option value="English">📚 English</option>
+            </select>
+
+            <select id="levelFilter">
+                <option value="">All Levels</option>
+                <option value="Easy">🟢 Easy</option>
+                <option value="Medium">🟡 Medium</option>
+                <option value="Hard">🔴 Hard</option>
+                <option value="Extreme">🟠 Extreme</option>
+                <option value="Impossible">⚫ Impossible</option>
+            </select>
+
+            <button onclick="filterLeaderboard()">Filter Results</button>
+            <button onclick="exportLeaderboard()" style="background-color: #28a745; margin-left: 10px;">
+                📊 Export CSV
+            </button>
+        </div>
+
+        <div class="table-container">
+            <table id="leaderboardTable">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Player</th>
+                        <th>Subject</th>
+                        <th>Level</th>
+                        <th>Score</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Overall data will be loaded here -->
+                </tbody>
+            </table>
+            <p id="no-data-message" style="display: none; text-align: center; margin-top: 20px; color: #666;">
+                No leaderboard data available. Complete a quiz to see results!
+            </p>
+        </div>
+
+        <!-- Statistics Summary -->
+        <div id="stats-summary" style="margin: 20px 0; padding: 15px; background: rgba(0,123,255,0.1); border-radius: 10px; display: none;">
+            <h4>📊 Statistics Summary</h4>
+            <div id="stats-content"></div>
+        </div>
+
+        <div class="action-buttons" style="text-align: center; margin-top: 30px;">
+            <a href="index.html" class="home-button">🏠 Back to Home</a>
+            <a href="auto-leaderboard.html" class="home-button" style="background-color: #28a745; margin-left: 10px;">
+                🚀 Auto Mode Leaderboard
+            </a>
+            <button onclick="clearLeaderboard()" class="action-button" style="background-color: #dc3545; margin-left: 10px;">
+                🗑️ Clear Data
+            </button>
+            <button onclick="toggleStats()" class="action-button" style="background-color: #17a2b8; margin-left: 10px;">
+                📈 Toggle Stats
+            </button>
+        </div>
+
+        <div class="dark-mode-toggle">
+            <label class="switch">
+                <input type="checkbox" id="darkToggle" onchange="toggleDarkMode()" />
+                <span class="slider round"></span>
+            </label>
+            <span style="margin-left: 10px">Dark Mode</span>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+    <script>
+        let allScores = [];
+        let filteredScores = [];
+        let personalScores = [];
+
+        // ✅ Theme configurations with proper particles
+        const themeParticlesConfig = {
+            'space': {
+                particles: {
+                    number: {
+                        value: 80
+                    },
+                    size: {
+                        value: 3
+                    },
+                    color: {
+                        value: "#ffffff"
+                    },
+                    line_linked: {
+                        enable: true,
+                        opacity: 0.6,
+                        color: "#ffffff"
+                    },
+                    move: {
+                        speed: 2
+                    }
+                }
+            },
+            'jungle': {
+                particles: {
+                    number: {
+                        value: 60
+                    },
+                    size: {
+                        value: 4
+                    },
+                    color: {
+                        value: "#d1fae5"
+                    },
+                    line_linked: {
+                        enable: true,
+                        opacity: 0.5,
+                        color: "#d1fae5"
+                    },
+                    move: {
+                        speed: 1.5
+                    }
+                }
+            },
+            'underwater': {
+                particles: {
+                    number: {
+                        value: 70
+                    },
+                    size: {
+                        value: 3
+                    },
+                    color: {
+                        value: "#dbeafe"
+                    },
+                    line_linked: {
+                        enable: true,
+                        opacity: 0.4,
+                        color: "#dbeafe"
+                    },
+                    move: {
+                        speed: 1
+                    }
+                }
+            },
+            'desert': {
+                particles: {
+                    number: {
+                        value: 40
+                    },
+                    size: {
+                        value: 2
+                    },
+                    color: {
+                        value: "#5c3e21"
+                    },
+                    line_linked: {
+                        enable: true,
+                        opacity: 0.3,
+                        color: "#5c3e21"
+                    },
+                    move: {
+                        speed: 0.5
+                    }
+                }
+            },
+            'forest': {
+                particles: {
+                    number: {
+                        value: 50
+                    },
+                    size: {
+                        value: 3
+                    },
+                    color: {
+                        value: "#f0fff0"
+                    },
+                    line_linked: {
+                        enable: true,
+                        opacity: 0.5,
+                        color: "#f0fff0"
+                    },
+                    move: {
+                        speed: 1
+                    }
+                }
+            },
+            'default': {
+                particles: {
+                    number: {
+                        value: 60
+                    },
+                    size: {
+                        value: 3
+                    },
+                    color: {
+                        value: "#ffffff"
+                    },
+                    line_linked: {
+                        enable: true,
+                        opacity: 0.4,
+                        color: "#ffffff"
+                    },
+                    move: {
+                        speed: 1
+                    }
+                }
+            }
+        };
+
+        // ✅ Function to load and apply stored theme
+        function loadAndApplyTheme() {
+            const storedTheme = localStorage.getItem('theme');
+            if (storedTheme) {
+                document.body.classList.add(`theme-${storedTheme}`);
+                console.log('✅ Applied stored theme:', storedTheme);
+            }
+        }
+
+        // ✅ Function to initialize particles based on theme
+        function initializeParticles() {
+            const storedTheme = localStorage.getItem('theme');
+            const config = themeParticlesConfig[storedTheme] || themeParticlesConfig['default'];
+
+            if (typeof particlesJS !== 'undefined') {
+                particlesJS("particles-js", config);
+                console.log('✅ Particles initialized for theme:', storedTheme || 'default');
+            } else {
+                console.warn('⚠️ Particles.js not loaded');
+            }
+        }
+
+        function loadLeaderboard() {
+            try {
+                const leaderboard = JSON.parse(localStorage.getItem('leaderboard')) || [];
+                allScores = leaderboard;
+                filteredScores = [...allScores];
+
+                // Get current user's scores
+                const currentUsername = localStorage.getItem('username') || 'Guest';
+                personalScores = allScores.filter(entry =>
+                    (entry.username || 'Anonymous') === currentUsername
+                );
+
+                console.log('✅ Loaded leaderboard data:', allScores.length, 'entries');
+                console.log('✅ Personal scores:', personalScores.length, 'entries');
+
+                displayPersonalProgress();
+                displayLeaderboard();
+                updateStatsDisplay();
+            } catch (error) {
+                console.error('❌ Error loading leaderboard:', error);
+                allScores = [];
+                filteredScores = [];
+                personalScores = [];
+                displayPersonalProgress();
+                displayLeaderboard();
+            }
+        }
+
+        function displayPersonalProgress() {
+            const personalTable = document.getElementById('personalTable');
+            const personalStats = document.getElementById('personal-stats');
+            const emptyState = document.getElementById('personal-empty-state');
+
+            if (personalScores.length === 0) {
+                personalTable.style.display = 'none';
+                personalStats.style.display = 'none';
+                emptyState.style.display = 'block';
+                return;
+            }
+
+            personalTable.style.display = 'table';
+            personalStats.style.display = 'grid';
+            emptyState.style.display = 'none';
+
+            // Update personal stats
+            const totalAttempts = personalScores.length;
+            const avgScore = (personalScores.reduce((sum, entry) => sum + (entry.score || 0), 0) / totalAttempts).toFixed(1);
+            const bestScore = Math.max(...personalScores.map(entry => entry.score || 0));
+            const perfectScores = personalScores.filter(entry => entry.score === 10).length;
+
+            document.getElementById('personal-total').textContent = totalAttempts;
+            document.getElementById('personal-average').textContent = avgScore;
+            document.getElementById('personal-best').textContent = bestScore + '/10';
+            document.getElementById('personal-perfect').textContent = perfectScores;
+
+            // Sort personal scores by date (newest first)
+            const sortedPersonalScores = [...personalScores].sort((a, b) =>
+                new Date(b.createdAt) - new Date(a.createdAt)
+            );
+
+            // Display personal table
+            const personalTableBody = personalTable.querySelector('tbody');
+            personalTableBody.innerHTML = sortedPersonalScores.map((entry, index) => {
+                const subject = entry.subject || 'Unknown';
+                const level = entry.level || 'Unknown';
+                const score = entry.score || 0;
+                const date = entry.createdAt ? new Date(entry.createdAt).toLocaleDateString() : 'Unknown';
+
+                // Performance indicator
+                let performanceClass = '';
+                let performanceText = '';
+                if (score === 10) {
+                    performanceClass = 'perfect-score';
+                    performanceText = '🎯 Perfect';
+                } else if (score >= 8) {
+                    performanceClass = 'excellent-score';
+                    performanceText = '⭐ Excellent';
+                } else if (score >= 6) {
+                    performanceClass = 'good-score';
+                    performanceText = '👍 Good';
+                } else if (score >= 4) {
+                    performanceClass = 'average-score';
+                    performanceText = '📚 Average';
+                } else {
+                    performanceClass = 'needs-improvement';
+                    performanceText = '📈 Keep Trying';
+                }
+
+                return `
+                    <tr>
+                        <td style="font-weight: bold; text-align: center;">#${index + 1}</td>
+                        <td>
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                ${getSubjectIcon(subject)}
+                                <span>${subject}</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                ${getLevelIcon(level)}
+                                <span>${level}</span>
+                            </div>
+                        </td>
+                        <td style="font-weight: bold; color: #007bff; text-align: center;">
+                            ${score}/10
+                        </td>
+                        <td class="${performanceClass}" style="text-align: center;">
+                            ${performanceText}
+                        </td>
+                        <td style="font-size: 0.9em; color: #666; text-align: center;">
+                            ${date}
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function displayLeaderboard() {
+            const tableBody = document.querySelector('#leaderboardTable tbody');
+            const noDataMessage = document.getElementById('no-data-message');
+
+            if (!tableBody) {
+                console.error('❌ Leaderboard table body not found');
+                return;
+            }
+
+            if (filteredScores.length === 0) {
+                tableBody.innerHTML = '';
+                if (noDataMessage) {
+                    noDataMessage.style.display = 'block';
+                }
+                return;
+            }
+
+            if (noDataMessage) {
+                noDataMessage.style.display = 'none';
+            }
+
+            // Get current user for highlighting
+            const currentUsername = localStorage.getItem('username') || 'Guest';
+
+            tableBody.innerHTML = filteredScores.map((entry, index) => {
+                const avatar = entry.avatar || entry.selectedAvatar || '👤';
+                const username = entry.username || 'Anonymous';
+                const subject = entry.subject || 'Unknown';
+                const level = entry.level || 'Unknown';
+                const score = entry.score || 0;
+                const date = entry.createdAt ? new Date(entry.createdAt).toLocaleDateString() : 'Unknown';
+
+                // Add medal emojis for top 3
+                let rankDisplay = index + 1;
+                if (index === 0) rankDisplay = '🥇 1st';
+                else if (index === 1) rankDisplay = '🥈 2nd';
+                else if (index === 2) rankDisplay = '🥉 3rd';
+                else rankDisplay = `#${index + 1}`;
+
+                // Highlight current user and top performers
+                let rowClass = '';
+                if (username === currentUsername) {
+                    rowClass = 'current-user';
+                } else if (index < 3) {
+                    rowClass = 'top-scorer';
+                }
+
+                // Calculate performance badge
+                let performanceBadge = '';
+                if (score === 10) performanceBadge = ' 🎯';
+                else if (score >= 8) performanceBadge = ' ⭐';
+                else if (score >= 6) performanceBadge = ' 👍';
+
+                return `
+                    <tr class="${rowClass}">
+                        <td style="font-weight: bold; text-align: center;">${rankDisplay}</td>
+                        <td>
+                            <div style="display: flex; align-items: center; gap: 8px;">
+                                <span style="font-size: 1.4em;">${avatar}</span>
+                                <strong>${username}${username === currentUsername ? ' (You)' : ''}</strong>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                ${getSubjectIcon(subject)}
+                                <span>${subject}</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                ${getLevelIcon(level)}
+                                <span>${level}</span>
+                            </div>
+                        </td>
+                        <td style="font-weight: bold; color: #007bff; text-align: center;">
+                            ${score}/10${performanceBadge}
+                        </td>
+                        <td style="font-size: 0.9em; color: #666; text-align: center;">
+                            ${date}
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function getSubjectIcon(subject) {
+            const icons = {
+                'Math': '📊',
+                'math': '📊',
+                'Science': '🔬',
+                'science': '🔬',
+                'English': '📚',
+                'english': '📚'
+            };
+            return icons[subject] || '📖';
+        }
+
+        function getLevelIcon(level) {
+            const icons = {
+                'Easy': '🟢',
+                'easy': '🟢',
+                'Medium': '🟡',
+                'medium': '🟡',
+                'Hard': '🔴',
+                'hard': '🔴',
+                'Extreme': '🟠',
+                'extreme': '🟠',
+                'Impossible': '⚫',
+                'impossible': '⚫'
+            };
+            return icons[level] || '⚪';
+        }
+
+        function filterLeaderboard() {
+            const subjectFilter = document.getElementById('subjectFilter');
+            const levelFilter = document.getElementById('levelFilter');
+
+            if (!subjectFilter || !levelFilter) {
+                console.error('❌ Filter elements not found');
+                return;
+            }
+
+            const selectedSubject = subjectFilter.value;
+            const selectedLevel = levelFilter.value;
+
+            filteredScores = allScores.filter(entry => {
+                const matchesSubject = !selectedSubject ||
+                    entry.subject === selectedSubject ||
+                    (entry.subject && entry.subject.toLowerCase() === selectedSubject.toLowerCase());
+                const matchesLevel = !selectedLevel ||
+                    entry.level === selectedLevel ||
+                    (entry.level && entry.level.toLowerCase() === selectedLevel.toLowerCase());
+                return matchesSubject && matchesLevel;
+            });
+
+            // Re-sort filtered results
+            filteredScores.sort((a, b) => {
+                if (b.score !== a.score) {
+                    return b.score - a.score;
+                }
+                return new Date(b.createdAt) - new Date(a.createdAt);
+            });
+
+            displayLeaderboard();
+            console.log('🔍 Filtered leaderboard:', filteredScores.length, 'entries');
+        }
+
+        function clearLeaderboard() {
+            const confirmMessage = 'Are you sure you want to clear all leaderboard data?\n\nThis action cannot be undone and will remove all quiz results.';
+
+            if (confirm(confirmMessage)) {
+                try {
+                    localStorage.removeItem('leaderboard');
+                    localStorage.removeItem('lastScore');
+                    allScores = [];
+                    filteredScores = [];
+                    personalScores = [];
+                    displayPersonalProgress();
+                    displayLeaderboard();
+                    updateStatsDisplay();
+
+                    const successMsg = '✅ Leaderboard data cleared successfully!';
+                    alert(successMsg);
+                    console.log(successMsg);
+                } catch (error) {
+                    console.error('❌ Error clearing leaderboard:', error);
+                    alert('❌ Failed to clear leaderboard data. Please try again.');
+                }
+            }
+        }
+
+        function exportLeaderboard() {
+            if (filteredScores.length === 0) {
+                alert('No data to export!');
+                return;
+            }
+
+            try {
+                const csvContent = [
+                    ['Rank', 'Username', 'Avatar', 'Subject', 'Level', 'Score', 'Date'],
+                    ...filteredScores.map((entry, index) => [
+                        index + 1,
+                        entry.username || 'Anonymous',
+                        entry.avatar || entry.selectedAvatar || '👤',
+                        entry.subject || 'Unknown',
+                        entry.level || 'Unknown',
+                        entry.score || 0,
+                        entry.createdAt ? new Date(entry.createdAt).toLocaleDateString() : 'Unknown'
+                    ])
+                ].map(row => row.map(cell => `"${cell}"`).join(',')).join('\n');
+
+                const blob = new Blob([csvContent], {
+                    type: 'text/csv'
+                });
+                const url = window.URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `manual-leaderboard-${new Date().toISOString().split('T')[0]}.csv`;
+                a.style.display = 'none';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                window.URL.revokeObjectURL(url);
+
+                console.log('📊 Leaderboard exported successfully');
+                alert('📊 Leaderboard exported successfully!');
+            } catch (error) {
+                console.error('❌ Error exporting leaderboard:', error);
+                alert('❌ Failed to export leaderboard data.');
+            }
+        }
+
+        function getLeaderboardStats() {
+            if (allScores.length === 0) return null;
+
+            const stats = {
+                totalEntries: allScores.length,
+                averageScore: (allScores.reduce((sum, entry) => sum + (entry.score || 0), 0) / allScores.length).toFixed(1),
+                perfectScores: allScores.filter(entry => entry.score === 10).length,
+                subjectBreakdown: {},
+                levelBreakdown: {},
+                topPerformer: allScores[0] || null
+            };
+
+            // Subject breakdown
+            allScores.forEach(entry => {
+                const subject = entry.subject || 'Unknown';
+                stats.subjectBreakdown[subject] = (stats.subjectBreakdown[subject] || 0) + 1;
+            });
+
+            // Level breakdown
+            allScores.forEach(entry => {
+                const level = entry.level || 'Unknown';
+                stats.levelBreakdown[level] = (stats.levelBreakdown[level] || 0) + 1;
+            });
+
+            return stats;
+        }
+
+        function updateStatsDisplay() {
+            const stats = getLeaderboardStats();
+            const statsContent = document.getElementById('stats-content');
+
+            if (!stats || !statsContent) return;
+
+            const topPerformerAvatar = stats.topPerformer ? (stats.topPerformer.avatar || stats.topPerformer.selectedAvatar || '👤') : '👤';
+
+            statsContent.innerHTML = `
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+                    <div>
+                        <strong>Total Entries:</strong> ${stats.totalEntries}
+                    </div>
+                    <div>
+                        <strong>Average Score:</strong> ${stats.averageScore}/10
+                    </div>
+                    <div>
+                        <strong>Perfect Scores:</strong> ${stats.perfectScores}
+                    </div>
+                    <div>
+                        <strong>Top Performer:</strong> 
+                        ${stats.topPerformer ? `${topPerformerAvatar} ${stats.topPerformer.username} (${stats.topPerformer.score}/10)` : 'None'}
+                    </div>
+                </div>
+                <div style="margin-top: 15px;">
+                    <strong>Subject Breakdown:</strong>
+                    ${Object.entries(stats.subjectBreakdown).map(([subject, count]) => 
+                        `<span style="margin-right: 15px;">${getSubjectIcon(subject)} ${subject}: ${count}</span>`
+                    ).join('')}
+                </div>
+                <div style="margin-top: 10px;">
+                    <strong>Level Breakdown:</strong>
+                    ${Object.entries(stats.levelBreakdown).map(([level, count]) => 
+                        `<span style="margin-right: 15px;">${getLevelIcon(level)} ${level}: ${count}</span>`
+                    ).join('')}
+                </div>
+            `;
+        }
+
+        function toggleStats() {
+            const statsSection = document.getElementById('stats-summary');
+            if (statsSection.style.display === 'none' || !statsSection.style.display) {
+                statsSection.style.display = 'block';
+                updateStatsDisplay();
+            } else {
+                statsSection.style.display = 'none';
+            }
+        }
+
+        function displayCurrentUser() {
+            const currentUserName = document.getElementById('current-user-name');
+            const currentUserAvatar = document.getElementById('current-user-avatar');
+            
+            const username = localStorage.getItem('username') || 'Guest';
+            const avatar = localStorage.getItem('avatar') || localStorage.getItem('selectedAvatar') || '👤';
+            
+            console.log('Displaying current user:', { username, avatar });
+            
+            if (currentUserName) {
+                currentUserName.textContent = username;
+            }
+            if (currentUserAvatar) {
+                currentUserAvatar.textContent = avatar;
+            }
+        }
+
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark");
+            localStorage.setItem("darkMode", document.body.classList.contains("dark"));
+        }
+
+        // Initialize page
+        document.addEventListener("DOMContentLoaded", () => {
+            console.log('🚀 Initializing leaderboard page...');
+
+            // ✅ Load and apply theme FIRST
+            loadAndApplyTheme();
+
+            // Load dark mode preference
+            const isDarkMode = localStorage.getItem("darkMode") === "true";
+            if (isDarkMode) {
+                document.body.classList.add("dark");
+                const darkToggle = document.getElementById("darkToggle");
+                if (darkToggle) {
+                    darkToggle.checked = true;
+                }
+            }
+
+            // Display current user
+            displayCurrentUser();
+
+            // Load leaderboard data
+            loadLeaderboard();
+
+            // ✅ Initialize particles with theme support
+            initializeParticles();
+
+            // Set up event listeners for filters
+            const subjectFilter = document.getElementById('subjectFilter');
+            const levelFilter = document.getElementById('levelFilter');
+
+            if (subjectFilter) {
+                subjectFilter.addEventListener('change', filterLeaderboard);
+            }
+
+            if (levelFilter) {
+                levelFilter.addEventListener('change', filterLeaderboard);
+            }
+
+            // Check if user just completed a quiz
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get('showRetry') === 'true') {
+                const lastScore = localStorage.getItem('lastScore');
+                if (lastScore) {
+                    setTimeout(() => {
+                        const message = `🎉 Congratulations! You scored ${lastScore}/10 points!`;
+                        alert(message);
+                        localStorage.removeItem('lastScore');
+                    }, 1000);
+                }
+            }
+
+            console.log('✅ Leaderboard initialized successfully');
+        });
+    </script>

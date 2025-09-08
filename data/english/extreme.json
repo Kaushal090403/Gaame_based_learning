@@ -1,0 +1,121 @@
+[{
+        "question": "What is the difference between a subordinate clause and an independent clause?",
+        "options": ["They are the same.", "A subordinate clause can stand alone as a sentence, but an independent clause cannot.", "An independent clause can stand alone, but a subordinate clause cannot.", "A subordinate clause always comes first."],
+        "answer": "An independent clause can stand alone, but a subordinate clause cannot.",
+        "hint": "Subordinate clauses begin with words like 'because,' 'while,' or 'although'."
+    },
+    {
+        "question": "Which type of figurative language is used in the phrase 'The wind whispered through the trees'?",
+        "options": ["Metaphor", "Personification", "Hyperbole", "Idiom"],
+        "answer": "Personification",
+        "hint": "It gives a human quality to a non-human thing."
+    },
+    {
+        "question": "Which of the following sentences uses a comma correctly?",
+        "options": ["He was tired, yet he kept working.", "He was tired yet, he kept working.", "He was, tired yet he kept working.", "He was tired yet he kept working."],
+        "answer": "He was tired, yet he kept working.",
+        "hint": "A comma is used before a coordinating conjunction that connects two independent clauses."
+    },
+    {
+        "question": "Identify the verb in the passive voice: 'The letter was written by me.'",
+        "options": ["letter", "was written", "by", "me"],
+        "answer": "was written",
+        "hint": "The subject of the sentence receives the action."
+    },
+    {
+        "question": "What is a paradox?",
+        "options": ["A statement that is always true.", "A statement that seems self-contradictory but contains a deeper truth.", "A simple comparison.", "An exaggerated statement."],
+        "answer": "A statement that seems self-contradictory but contains a deeper truth.",
+        "hint": "Think of phrases like 'less is more'."
+    },
+    {
+        "question": "Which of these is an example of a rhetorical question?",
+        "options": ["What time is it?", "How much does that cost?", "Are you serious?", "What is your name?"],
+        "answer": "Are you serious?",
+        "hint": "A rhetorical question is asked for effect, not to get an answer."
+    },
+    {
+        "question": "What is the function of an adverbial phrase?",
+        "options": ["To describe a noun.", "To describe a verb, adjective, or another adverb.", "To join two sentences.", "To introduce a subject."],
+        "answer": "To describe a verb, adjective, or another adverb.",
+        "hint": "It's a group of words that acts like an adverb."
+    },
+    {
+        "question": "Which of the following demonstrates the correct use of 'who' and 'whom'?",
+        "options": ["Who did you give the book to?", "Whom did you give the book to?", "Who went to the store?", "Who are you talking about?"],
+        "answer": "Whom did you give the book to?",
+        "hint": "Use 'whom' when the pronoun is the object of the verb or a preposition."
+    },
+    {
+        "question": "What is the difference between denotation and connotation?",
+        "options": ["Denotation is the literal meaning, connotation is the implied or emotional meaning.", "They are the same.", "Denotation is the sound of a word, connotation is its spelling.", "Denotation is the word's history, connotation is its current use."],
+        "answer": "Denotation is the literal meaning, connotation is the implied or emotional meaning.",
+        "hint": "Think of the feelings a word evokes."
+    },
+    {
+        "question": "What is the literary term for a character who changes over the course of a story?",
+        "options": ["Flat character", "Static character", "Round character", "Dynamic character"],
+        "answer": "Dynamic character",
+        "hint": "This character undergoes a significant internal change."
+    },
+    {
+        "question": "Which sentence is grammatically correct?",
+        "options": ["The dog laid down.", "The dog lay down.", "The dog lied down.", "The dog lays down."],
+        "answer": "The dog lay down.",
+        "hint": "'Lay' means to recline, while 'laid' is the past tense of 'to lay something down'."
+    },
+    {
+        "question": "What is the purpose of an 'appositive' phrase?",
+        "options": ["To introduce a new sentence.", "To rename or further identify a noun.", "To describe a verb.", "To express an emotion."],
+        "answer": "To rename or further identify a noun.",
+        "hint": "It's a noun phrase that sits next to another noun to explain or modify it."
+    },
+    {
+        "question": "What is the difference between a simile and a metaphor?",
+        "options": ["A simile uses 'like' or 'as' to compare, a metaphor states one thing is another.", "A simile is a comparison, a metaphor is not.", "A simile uses exaggeration, a metaphor uses personification.", "There is no difference."],
+        "answer": "A simile uses 'like' or 'as' to compare, a metaphor states one thing is another.",
+        "hint": "Think of 'The boy is like a lion' versus 'The boy is a lion'."
+    },
+    {
+        "question": "Which of these is a coordinating conjunction?",
+        "options": ["although", "because", "yet", "after"],
+        "answer": "yet",
+        "hint": "Remember the acronym FANBOYS (For, And, Nor, But, Or, Yet, So)."
+    },
+    {
+        "question": "What is a 'gerund'?",
+        "options": ["A verb that acts as an adjective.", "A verb that acts as a noun, ending in -ing.", "A verb that is always in the past tense.", "A word that connects two sentences."],
+        "answer": "A verb that acts as a noun, ending in -ing.",
+        "hint": "Think of the word 'running' in the sentence 'Running is my favorite activity'."
+    },
+    {
+        "question": "In the sentence 'The cat, a fluffy Persian, sat on the chair,' what is the appositive phrase?",
+        "options": ["The cat", "a fluffy Persian", "sat on the chair", "on the chair"],
+        "answer": "a fluffy Persian",
+        "hint": "This phrase renames or describes the noun 'cat'."
+    },
+    {
+        "question": "What is the correct use of the word 'its'?",
+        "options": ["The cat chased it's tail.", "Its a shame that he left.", "The dog wagged its tail.", "Its time to go."],
+        "answer": "The dog wagged its tail.",
+        "hint": "'Its' shows possession, while 'it's' is a contraction of 'it is'."
+    },
+    {
+        "question": "What is the literary term for a long speech by one character in a play or movie?",
+        "options": ["Dialogue", "Monologue", "Aside", "Soliloquy"],
+        "answer": "Monologue",
+        "hint": "This is a solo speech, but not necessarily to oneself."
+    },
+    {
+        "question": "Which of the following is a type of literary conflict?",
+        "options": ["Person vs. Self", "Person vs. House", "Person vs. Emotion", "Person vs. Time"],
+        "answer": "Person vs. Self",
+        "hint": "This is an internal struggle a character faces."
+    },
+    {
+        "question": "What is a euphemism?",
+        "options": ["A word that sounds like what it means.", "An exaggeration.", "A milder or indirect word or expression substituted for one considered to be too harsh or blunt.", "A type of figurative language."],
+        "answer": "A milder or indirect word or expression substituted for one considered to be too harsh or blunt.",
+        "hint": "Think of 'passed away' instead of 'died'."
+    }
+]

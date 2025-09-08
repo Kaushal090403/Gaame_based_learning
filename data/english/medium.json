@@ -1,0 +1,222 @@
+[
+    {
+        "question": "What is the synonym of 'happy'?",
+        "options": [
+            "sad",
+            "angry",
+            "joyful",
+            "tired"
+        ],
+        "answer": "joyful",
+        "explanation": "The correct answer is 'joyful' because it best fits the question."
+    },
+    {
+        "question": "Which word is an adjective: 'She wore a beautiful dress.'?",
+        "options": [
+            "beautiful",
+            "wore",
+            "dress",
+            "She"
+        ],
+        "answer": "beautiful",
+        "explanation": "The correct answer is 'beautiful' because it best fits the question."
+    },
+    {
+        "question": "Choose the correct homophone for: 'The wind blew the paper.'",
+        "options": [
+            "blue",
+            "blew",
+            "blow",
+            "bloo"
+        ],
+        "answer": "blew",
+        "explanation": "The correct answer is 'blew' because it best fits the question."
+    },
+    {
+        "question": "Select the correct preposition: 'He walked __ the bridge.'",
+        "options": [
+            "on",
+            "over",
+            "under",
+            "by"
+        ],
+        "answer": "over",
+        "explanation": "The correct answer is 'over' because it best fits the question."
+    },
+    {
+        "question": "Which sentence is in the past tense?",
+        "options": [
+            "I eat rice",
+            "She ran fast",
+            "He sings well",
+            "They go home"
+        ],
+        "answer": "She ran fast",
+        "explanation": "The correct answer is 'She ran fast' because it best fits the question."
+    },
+    {
+        "question": "Which of the following is a conjunction?",
+        "options": [
+            "and",
+            "the",
+            "him",
+            "not"
+        ],
+        "answer": "and",
+        "explanation": "The correct answer is 'and' because it best fits the question."
+    },
+    {
+        "question": "What is the antonym of 'brave'?",
+        "options": [
+            "bold",
+            "timid",
+            "strong",
+            "wise"
+        ],
+        "answer": "timid",
+        "explanation": "The correct answer is 'timid' because it best fits the question."
+    },
+    {
+        "question": "Which word completes the sentence: 'I __ my homework.'",
+        "options": [
+            "did",
+            "do",
+            "will",
+            "doing"
+        ],
+        "answer": "did",
+        "explanation": "The correct answer is 'did' because it best fits the question."
+    },
+    {
+        "question": "Which word is a possessive pronoun?",
+        "options": [
+            "mine",
+            "he",
+            "they",
+            "us"
+        ],
+        "answer": "mine",
+        "explanation": "The correct answer is 'mine' because it best fits the question."
+    },
+    {
+        "question": "Choose the correct punctuation: 'What is your name__'",
+        "options": [
+            ".",
+            "!",
+            ",",
+            "?"
+        ],
+        "answer": "?",
+        "explanation": "The correct answer is '?' because it best fits the question."
+    },
+    {
+        "question": "Identify the adverb: 'She sings beautifully.'",
+        "options": [
+            "She",
+            "sings",
+            "beautifully",
+            "song"
+        ],
+        "answer": "beautifully",
+        "explanation": "The correct answer is 'beautifully' because it best fits the question."
+    },
+    {
+        "question": "What is a synonym of 'happy'?",
+        "options": [
+            "sad",
+            "angry",
+            "joyful",
+            "mad"
+        ],
+        "answer": "joyful",
+        "explanation": "The correct answer is 'joyful' because it best fits the question."
+    },
+    {
+        "question": "Which sentence is in the past tense?",
+        "options": [
+            "I go to school.",
+            "I am going to school.",
+            "I went to school.",
+            "I goes to school."
+        ],
+        "answer": "I went to school.",
+        "explanation": "The correct answer is 'I went to school.' because it best fits the question."
+    },
+    {
+        "question": "Choose the correct conjunction: 'I was tired ___ I kept working.'",
+        "options": [
+            "because",
+            "and",
+            "but",
+            "so"
+        ],
+        "answer": "but",
+        "explanation": "The correct answer is 'but' because it best fits the question."
+    },
+    {
+        "question": "Identify the correct form: 'He has ___ his homework.'",
+        "options": [
+            "do",
+            "did",
+            "done",
+            "does"
+        ],
+        "answer": "done",
+        "explanation": "The correct answer is 'done' because it best fits the question."
+    },
+    {
+        "question": "Which word is an adjective?",
+        "options": [
+            "quick",
+            "run",
+            "jump",
+            "go"
+        ],
+        "answer": "quick",
+        "explanation": "The correct answer is 'quick' because it best fits the question."
+    },
+    {
+        "question": "Which is an exclamatory sentence?",
+        "options": [
+            "She is reading.",
+            "Please open the door.",
+            "What a beautiful dress!",
+            "Is it raining?"
+        ],
+        "answer": "What a beautiful dress!",
+        "explanation": "The correct answer is 'What a beautiful dress!' because it best fits the question."
+    },
+    {
+        "question": "Choose the correct sentence:",
+        "options": [
+            "She don't like pizza.",
+            "She doesn't like pizza.",
+            "She isn't likes pizza.",
+            "She don't likes pizza."
+        ],
+        "answer": "She doesn't like pizza.",
+        "explanation": "The correct answer is 'She doesn't like pizza.' because it best fits the question."
+    },
+    {
+        "question": "What is the opposite of 'buy'?",
+        "options": [
+            "sell",
+            "purchase",
+            "pay",
+            "take"
+        ],
+        "answer": "sell",
+        "explanation": "The correct answer is 'sell' because it best fits the question."
+    },
+    {
+        "question": "Which is a proper noun?",
+        "options": [
+            "boy",
+            "city",
+            "Rahul",
+            "book"
+        ],
+        "answer": "Rahul",
+        "explanation": "The correct answer is 'Rahul' because it best fits the question."
+    }
+]

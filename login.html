@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game-Based Learning Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <style>
+        /* Avatar selection styles */
+        
+        .avatar-select {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .avatar-option {
+            width: 70px;
+            height: 70px;
+            border: 3px solid transparent;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5em;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .avatar-option:hover {
+            transform: scale(1.1);
+            box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+        }
+        
+        .avatar-option.selected {
+            border-color: #007bff;
+            box-shadow: 0 0 20px rgba(0, 123, 255, 0.6);
+            transform: scale(1.05);
+        }
+        
+        body.dark .avatar-option.selected {
+            border-color: #82b1ff;
+            box-shadow: 0 0 20px rgba(130, 177, 255, 0.6);
+        }
+        /* Theme preview */
+        
+        .theme-select {
+            margin: 20px 0;
+        }
+        /* User preview section */
+        
+        .user-preview {
+            margin: 20px 0;
+            padding: 15px;
+            background: rgba(0, 123, 255, 0.1);
+            border-radius: 10px;
+            border-left: 4px solid #007bff;
+            display: none;
+        }
+        
+        .user-preview.show {
+            display: block;
+            animation: slideIn 0.5s ease;
+        }
+        
+        .user-preview .preview-avatar {
+            font-size: 2em;
+            margin-right: 10px;
+        }
+        
+        .user-preview .preview-text {
+            font-weight: 600;
+            color: #007bff;
+        }
+        
+        body.dark .user-preview {
+            background: rgba(130, 177, 255, 0.2);
+        }
+        
+        body.dark .user-preview .preview-text {
+            color: #82b1ff;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="particles-js" style="position: fixed; z-index: -1; width: 100%; height: 100%;"></div>
+
+    <div class="container center">
+        <h2><span role="img" aria-label="lock">🔒</span> Student Login</h2>
+        <p>Please enter your name to start your learning journey.</p>
+        <input type="text" id="username" placeholder="Your Full Name" oninput="updatePreview()" />
+
+        <h3>Choose Your Avatar:</h3>
+        <div class="avatar-select">
+            <div class="avatar-option" data-avatar="🧑‍🚀" onclick="selectAvatar(this, '🧑‍🚀')">🧑‍🚀</div>
+            <div class="avatar-option" data-avatar="🐱" onclick="selectAvatar(this, '🐱')">🐱</div>
+            <div class="avatar-option" data-avatar="🐵" onclick="selectAvatar(this, '🐵')">🐵</div>
+            <div class="avatar-option" data-avatar="🦄" onclick="selectAvatar(this, '🦄')">🦄</div>
+            <div class="avatar-option" data-avatar="🐉" onclick="selectAvatar(this, '🐉')">🐉</div>
+            <div class="avatar-option" data-avatar="🤖" onclick="selectAvatar(this, '🤖')">🤖</div>
+        </div>
+
+        <div class="theme-select">
+            <h3>Choose Theme:</h3>
+            <select id="theme" onchange="applyThemeInstantly()">
+                <option value="space">🚀 Space</option>
+                <option value="jungle">🌿 Jungle</option>
+                <option value="underwater">🌊 Underwater</option>
+                <option value="desert">🏜️ Desert</option>
+                <option value="forest">🌲 Forest</option>
+            </select>
+        </div>
+
+        <!-- User Preview Section -->
+        <div class="user-preview" id="userPreview">
+            <div>
+                <span class="preview-avatar" id="previewAvatar">👤</span>
+                <span class="preview-text">Welcome, <span id="previewUsername">User</span>!</span>
+            </div>
+        </div>
+
+        <br><br>
+        <button onclick="saveAndProceed()">Start Learning Adventure</button>
+
+        <!-- Dark Mode Toggle -->
+        <div class="dark-mode-toggle">
+            <label class="switch">
+                <input type="checkbox" id="darkToggle" onchange="toggleDarkMode()" />
+                <span class="slider round"></span>
+            </label>
+            <span style="margin-left: 10px">Dark Mode</span>
+        </div>
+    </div>
+
+    <script>
+        let selectedAvatar = null;
+
+        function selectAvatar(element, avatarEmoji) {
+            // Remove selected class from all avatars
+            document.querySelectorAll('.avatar-option').forEach(option => {
+                option.classList.remove('selected');
+            });
+
+            // Add selected class to clicked avatar
+            element.classList.add('selected');
+            selectedAvatar = avatarEmoji;
+
+            // Store the selected avatar immediately
+            localStorage.setItem('selectedAvatar', avatarEmoji);
+            localStorage.setItem('avatar', avatarEmoji); // For compatibility
+
+            console.log('Avatar selected:', avatarEmoji);
+            updatePreview();
+        }
+
+        function updatePreview() {
+            const username = document.getElementById('username').value.trim();
+            const preview = document.getElementById('userPreview');
+            const previewAvatar = document.getElementById('previewAvatar');
+            const previewUsername = document.getElementById('previewUsername');
+
+            if (username && selectedAvatar) {
+                previewAvatar.textContent = selectedAvatar;
+                previewUsername.textContent = username;
+                preview.classList.add('show');
+            } else {
+                preview.classList.remove('show');
+            }
+        }
+
+        function applyThemeInstantly() {
+            const theme = document.getElementById('theme').value;
+
+            // Remove all existing theme classes
+            document.body.className = document.body.className.replace(/theme-\w+/g, '');
+
+            // Preserve dark mode if it's active
+            const isDark = document.body.classList.contains('dark');
+            if (isDark) {
+                document.body.classList.add('dark');
+            }
+
+            // Apply new theme
+            document.body.classList.add(`theme-${theme}`);
+
+            // Store theme
+            localStorage.setItem('theme', theme);
+
+            console.log('Theme applied instantly:', theme);
+            updateParticlesColor();
+        }
+
+        function saveAndProceed() {
+            const username = document.getElementById('username').value.trim();
+            const theme = document.getElementById('theme').value;
+
+            if (username === '') {
+                alert('Please enter your name.');
+                return;
+            }
+            if (!selectedAvatar) {
+                alert('Please select an avatar.');
+                return;
+            }
+
+            // Save all data to localStorage
+            localStorage.setItem('username', username);
+            localStorage.setItem('avatar', selectedAvatar);
+            localStorage.setItem('selectedAvatar', selectedAvatar); // Compatibility
+            localStorage.setItem('theme', theme);
+
+            console.log('Saved data:', {
+                username: username,
+                avatar: selectedAvatar,
+                theme: theme
+            });
+
+            // Show success message
+            const button = event.target;
+            const originalText = button.textContent;
+            button.textContent = '✅ Saved! Redirecting...';
+            button.disabled = true;
+
+            // Redirect to main page
+            setTimeout(() => {
+                window.location.href = 'index.html';
+            }, 1000);
+        }
+
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark");
+            localStorage.setItem("darkMode", document.body.classList.contains("dark"));
+            updateParticlesColor();
+        }
+
+        function updateParticlesColor() {
+            const isDark = document.body.classList.contains('dark');
+            const color = isDark ? '#ffffff' : '#000000';
+
+            // Reinitialize particles with new color
+            if (window.pJSDom && window.pJSDom[0]) {
+                window.pJSDom[0].pJS.particles.color.value = color;
+                window.pJSDom[0].pJS.particles.line_linked.color = color;
+            }
+        }
+
+        // Initialize page
+        document.addEventListener("DOMContentLoaded", () => {
+            console.log('🚀 Initializing login page...');
+
+            // Load dark mode preference first
+            const isDarkMode = localStorage.getItem("darkMode") === "true";
+            if (isDarkMode) {
+                document.body.classList.add("dark");
+                const darkToggle = document.getElementById("darkToggle");
+                if (darkToggle) {
+                    darkToggle.checked = true;
+                }
+            }
+
+            // Load and apply saved theme immediately
+            const storedTheme = localStorage.getItem('theme');
+            if (storedTheme) {
+                document.getElementById('theme').value = storedTheme;
+                document.body.classList.add(`theme-${storedTheme}`);
+                console.log('Applied stored theme:', storedTheme);
+            } else {
+                // Apply default theme (space)
+                document.body.classList.add('theme-space');
+            }
+
+            // Load saved avatar
+            const storedAvatar = localStorage.getItem('selectedAvatar') || localStorage.getItem('avatar');
+            if (storedAvatar) {
+                const avatarElement = document.querySelector(`[data-avatar="${storedAvatar}"]`);
+                if (avatarElement) {
+                    selectAvatar(avatarElement, storedAvatar);
+                }
+            }
+
+            // Load saved username
+            const storedUsername = localStorage.getItem('username');
+            if (storedUsername) {
+                document.getElementById('username').value = storedUsername;
+                updatePreview();
+            }
+
+            console.log('✅ Login page initialized');
+        });
+
+        // Initialize particles
+        particlesJS("particles-js", {
+            "particles": {
+                "number": {
+                    "value": 60,
+                    "density": {
+                        "enable": true,
+                        "value_area": 800
+                    }
+                },
+                "color": {
+                    "value": "#ffffff"
+                },
+                "shape": {
+                    "type": "circle"
+                },
+                "opacity": {
+                    "value": 0.5,
+                    "random": false
+                },
+                "size": {
+                    "value": 3,
+                    "random": true
+                },
+                "line_linked": {
+                    "enable": true,
+                    "distance": 150,
+                    "color": "#ffffff",
+                    "opacity": 0.4,
+                    "width": 1
+                },
+                "move": {
+                    "enable": true,
+                    "speed": 1,
+                    "direction": "none",
+                    "random": false,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false
+                }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": {
+                    "onhover": {
+                        "enable": true,
+                        "mode": "repulse"
+                    },
+                    "onclick": {
+                        "enable": true,
+                        "mode": "push"
+                    },
+                    "resize": true
+                },
+                "modes": {
+                    "repulse": {
+                        "distance": 100,
+                        "duration": 0.4
+                    },
+                    "push": {
+                        "particles_nb": 4
+                    }
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
+</body>
+
+</html>

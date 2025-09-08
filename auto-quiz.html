@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auto Progressive Quiz - Game-Based Learning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <style>
+        .level-indicator {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 600;
+            animation: levelPulse 2s infinite;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+        
+        @keyframes levelPulse {
+            0%,
+            100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.02);
+            }
+        }
+        
+        .level-transition {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        .level-transition.show {
+            display: flex;
+        }
+        
+        .transition-content {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 50px;
+            border-radius: 25px;
+            text-align: center;
+            animation: scaleUp 0.5s ease;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+        
+        .transition-content h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: white !important;
+        }
+        
+        .transition-content p {
+            font-size: 1.3em;
+            color: white !important;
+        }
+        
+        @keyframes scaleUp {
+            from {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+        
+        .difficulty-progress-bar {
+            width: 100%;
+            height: 10px;
+            background: #e0e0e0;
+            border-radius: 5px;
+            margin: 15px 0;
+            overflow: hidden;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .difficulty-progress {
+            height: 100%;
+            background: linear-gradient(90deg, #28a745, #ffc107, #fd7e14, #dc3545, #6f42c1);
+            transition: width 0.5s ease;
+            border-radius: 5px;
+        }
+        
+        body.dark .difficulty-progress-bar {
+            background: #444;
+        }
+        
+        .current-level-badge {
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 1em;
+            font-weight: 600;
+            margin-left: 15px;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+        }
+        
+        .level-easy {
+            background: #28a745;
+            color: white;
+        }
+        
+        .level-medium {
+            background: #ffc107;
+            color: black;
+        }
+        
+        .level-hard {
+            background: #fd7e14;
+            color: white;
+        }
+        
+        .level-extreme {
+            background: #dc3545;
+            color: white;
+        }
+        
+        .level-impossible {
+            background: #6f42c1;
+            color: white;
+        }
+        
+        .quiz-meta-bottom {
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .progress-container {
+            flex: 1;
+        }
+        
+        .progress-bar-container {
+            background: #e0e0e0;
+            height: 8px;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: 5px;
+        }
+        
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(45deg, #007bff, #0056b3);
+            transition: width 0.3s ease;
+            border-radius: 4px;
+        }
+        
+        body.dark .progress-bar-container {
+            background: #444;
+        }
+        
+        @media (max-width: 768px) {
+            .quiz-meta-bottom {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .transition-content {
+                padding: 30px;
+                margin: 20px;
+            }
+            .transition-content h2 {
+                font-size: 2em;
+            }
+            .transition-content p {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="particles-js" style="position: fixed; z-index: -1; width: 100%; height: 100%"></div>
+
+    <!-- Level Transition Overlay -->
+    <div class="level-transition" id="level-transition">
+        <div class="transition-content">
+            <h2 id="transition-title">🚀 Level Up!</h2>
+            <p id="transition-message">Difficulty increasing...</p>
+            <div class="difficulty-progress-bar">
+                <div class="difficulty-progress" id="transition-progress"></div>
+            </div>
+            <p style="font-size: 0.9em; opacity: 0.8; margin-top: 20px;">Get ready for the challenge!</p>
+        </div>
+    </div>
+
+    <div class="quiz-box">
+        <!-- Level Indicator -->
+        <div class="level-indicator" id="level-indicator">
+            🚀 Auto Progressive Mode
+            <span class="current-level-badge level-easy" id="current-level-badge">🟢 Easy</span>
+        </div>
+
+        <div class="quiz-meta">
+            <div class="meta-left">
+                <span class="icon">👤</span> <strong>Learner:</strong>
+                <span id="display-avatar">👤</span>
+                <span id="display-username">Loading...</span>
+            </div>
+            <div class="meta-right">
+                <span class="icon">📚</span> <strong>Subject:</strong> <span id="display-subject">-</span> &nbsp;|&nbsp;
+                <span class="icon">🏆</span> <strong>Level:</strong> <span id="current-level">Easy</span> &nbsp;|&nbsp;
+                <span class="icon">💯</span> <strong>Score:</strong> <span id="score">0</span>
+            </div>
+            <div class="quiz-meta-bottom">
+                <div class="progress-container">
+                    <strong>Progress:</strong> <span id="question-count">0/20</span>
+                    <div class="progress-bar-container">
+                        <div id="progress" class="progress-bar"></div>
+                    </div>
+                </div>
+                <div style="flex: 1;">
+                    <strong>Difficulty Progress:</strong>
+                    <div class="difficulty-progress-bar">
+                        <div class="difficulty-progress" id="difficulty-progress" style="width: 5%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="timer-container">
+            <div id="timer-bar" class="timer-bar"></div>
+            <span id="timer-text">15s</span>
+        </div>
+
+        <h2 id="question">Loading Question...</h2>
+        <div id="options" class="options-container"></div>
+        <div id="feedback-container"></div>
+        <div id="explanation-box" class="explanation-box"></div>
+
+        <div class="quiz-controls" style="margin-top: 20px;">
+            <button id="speak-btn">🔊 Read Question</button>
+            <button id="hintButton">💡 Hint</button>
+            <a href="index.html" class="home-button">🏠 Home</a>
+        </div>
+    </div>
+
+    <div class="dark-mode-toggle">
+        <label class="switch">
+            <input type="checkbox" id="darkToggle" onchange="toggleDarkMode()" />
+            <span class="slider round"></span>
+        </label>
+        <span style="margin-left: 10px">Dark Mode</span>
+    </div>
+
+    <script src="auto-quiz-script.js"></script>
+    <script>
+        // Initialize particles
+        particlesJS("particles-js", {
+            particles: {
+                number: {
+                    value: 60
+                },
+                size: {
+                    value: 3
+                },
+                color: {
+                    value: "#ffffff"
+                },
+                line_linked: {
+                    enable: true,
+                    opacity: 0.4
+                },
+                move: {
+                    speed: 1
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
